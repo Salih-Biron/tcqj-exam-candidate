@@ -1,0 +1,126 @@
+{
+  "decisions": [
+    {
+      "pair": [
+        "02.png",
+        "01.png"
+      ],
+      "confidence_count": 33272,
+      "max_confidence": 3.8204689025878906,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "03.png",
+        "02.png"
+      ],
+      "confidence_count": 32720,
+      "max_confidence": 2.4562995433807373,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "04.png",
+        "03.png"
+      ],
+      "confidence_count": 26996,
+      "max_confidence": 1.9666496515274048,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "05.png",
+        "04.png"
+      ],
+      "confidence_count": 27298,
+      "max_confidence": 1.9196064472198486,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "06.png",
+        "05.png"
+      ],
+      "confidence_count": 26771,
+      "max_confidence": 1.9072411060333252,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "07.png",
+        "06.png"
+      ],
+      "confidence_count": 30013,
+      "max_confidence": 2.8258960247039795,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "01.png",
+        "02.png"
+      ],
+      "confidence_count": 33272,
+      "max_confidence": 3.8204689025878906,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "02.png",
+        "03.png"
+      ],
+      "confidence_count": 32720,
+      "max_confidence": 2.4562995433807373,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "03.png",
+        "04.png"
+      ],
+      "confidence_count": 26996,
+      "max_confidence": 1.9666496515274048,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "04.png",
+        "05.png"
+      ],
+      "confidence_count": 27298,
+      "max_confidence": 1.9196064472198486,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "05.png",
+        "06.png"
+      ],
+      "confidence_count": 26771,
+      "max_confidence": 1.9072411060333252,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    },
+    {
+      "pair": [
+        "06.png",
+        "07.png"
+      ],
+      "confidence_count": 30013,
+      "max_confidence": 2.8258960247039795,
+      "threshold": 5.0,
+      "branch": "dust3r_regression"
+    }
+  ],
+  "run_id": "20261127T104016Z_2f8e2c4d2146",
+  "config": "configs/scenes/scene_b.yaml"
+}

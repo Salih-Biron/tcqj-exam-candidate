@@ -1,0 +1,19 @@
+Original Python and wheel
+test 2.10.0+cu128 1 dot cuda
+Fatal Python error: Floating point exception
+
+Current thread 0x00007f46810ed740 (most recent call first):
+  File "/tmp/tcqj_dot_probe.py", line 7 in <module>
+
+Extension modules: numpy._core._multiarray_umath, numpy.linalg._umath_linalg, torch._C, torch._C._dynamo.autograd_compiler, torch._C._dynamo.eval_frame, torch._C._dynamo.guards, torch._C._dynamo.utils, torch._C._fft, torch._C._linalg, torch._C._nested, torch._C._nn, torch._C._sparse, torch._C._special (total: 13)
+bash: line 62: 50035 Floating point exceptionPYTHONFAULTHANDLER=1 python3 /tmp/tcqj_dot_probe.py 1 dot cuda
+exit=136
+
+Clean Python and CUDA 12.4 wheel
+test 2.6.0+cu124 1 dot cuda
+loss 0.0 grad_ok True
+exit=0
+
+Clean Python, 4096 elements
+test 2.6.0+cu124 4096 dot cuda
+loss 2048.0 grad_ok True

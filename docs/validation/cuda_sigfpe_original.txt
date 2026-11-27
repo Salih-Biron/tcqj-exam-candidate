@@ -1,0 +1,14 @@
+Source: the original CloudStudio faulthandler log, excerpt.
+Run: 20261127T080403Z_d3a867d8442e. The instrumented line 415 is the
+dot operation split from original sparse_ga.py line 407. The optimizer
+source instrumentation was in memory for this run.
+
+本次输出目录： /workspace/outputs/scene_a/20261127T080403Z_d3a867d8442e
+  0%|          | 0/100 [00:00<?, ?it/s]Fatal Python error: Floating point exception
+Current thread 0x00007f53d8194740 (most recent call first):
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 415 in loss_3d
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 465 in optimize_loop
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 500 in sparse_scene_optimizer
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 189 in sparse_global_alignment
+  File "/workspace/src/reconlab/backends/mast3r.py", line 317 in reconstruct
+  File "/workspace/src/reconlab/reconstruction_pipeline.py", line 110 in run

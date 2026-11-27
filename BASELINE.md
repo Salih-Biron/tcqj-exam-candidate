@@ -1,6 +1,6 @@
 # scene_a 基线
 
-在 CloudStudio Tesla T4 上使用原入口与默认场景参数完成。运行 ID 为 20261127T081705Z_fa469ab03a5a。
+在 CloudStudio Tesla T4 上使用原入口与默认场景参数完成。运行 ID 为 [20261127T081705Z_fa469ab03a5a](outputs/scene_a/20261127T081705Z_fa469ab03a5a/run_manifest.json)。
 
 | 项目 | 实际值 | 来源 |
 |---|---:|---|
@@ -43,3 +43,13 @@
 - cameras.json 的 scale_status 为 unverified。该次重建的绝对物理尺度未经验证，点云距离不能直接当作经标定的真实米数。
 - standard_result.json 的 availability.point_confidence 为 unavailable。后端没有提供经验证的逐观测置信度，优化时的匹配权重与逐点重建置信度含义不同。
 - 已验证程序完成和 PLY 导出。场景没有标定真值，几何质量仍需要单独评价。
+
+## 最终提交回归
+
+在完全隔离的 cu124 环境、相对权重路径和题目原版入口及匹配实现下，A3 [20261127T104543Z_82eb961b5e7a](outputs/scene_a/20261127T104543Z_82eb961b5e7a/run_manifest.json) 完成。结果为 14,734 个点、2 台相机、1 条无向边，端到端 38.702 秒，峰值 3.167 GiB。
+
+A0、仅恢复原入口的 A2 [20261127T104244Z_b17750006da3](outputs/scene_a/20261127T104244Z_b17750006da3/run_manifest.json)，以及恢复两处临时修改后的 A3，PLY SHA256 相同。
+
+~~~text
+95b514f1639f589acd664e1e9d85a01005f583be7265a8ba6953d40cc517296d
+~~~

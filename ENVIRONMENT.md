@@ -28,13 +28,14 @@ python3 -m venv --system-site-packages "$HOME/.venvs/tcqj-cu124"
 
 使用完全隔离的 $HOME/.venvs/tcqj-exam，按 SUBMISSION.md 安装项目依赖。pip check 通过。同一 CUDA 点积最小用例通过，预检 ID 为 20261127T082713Z_0eb86cb115df，默认 scene_a 完整回归 ID 为 20261127T082723Z_b29b6ec861b7。权重声明已改为项目内相对路径，SHA256 保持原值。
 
-### 最小点积复现
+## 原始日志和独立复测
 
-同一份代码用两个环境的解释器分别运行。系统组合即使把 n 改为 1 也触发退出状态 136。实际复验使用 n=4096。
+[原始崩溃日志摘录](docs/validation/cuda_sigfpe_original.txt)对应 run 20261127T080403Z_d3a867d8442e。探针在内存中把原源码第 407 行的距离和加权点积拆开，日志里的第 415 行对应拆开的点积。SIGFPE 终止进程后，程序来不及写出最终状态，该 run 的状态文件保留 running。[独立点积复测](docs/validation/cuda_dot_recheck.txt)记录了原环境退出 136，以及 cu124 环境执行成功和梯度通过。此证据定位到当前机器上的运行组合，CUDA 库内部的具体故障仍未定位。
 
 ~~~python
 import torch
-n = 4096
+
+n = 4096  # 改为 1 可复验极小输入
 x = torch.linspace(0, 1, n, device="cuda")
 y = torch.ones(n, device="cuda", requires_grad=True)
 loss = x @ y
@@ -42,4 +43,4 @@ loss.backward()
 print(loss.item(), torch.allclose(y.grad, x))
 ~~~
 
-把点积一行换为 loss = (x * y).sum() 可核对等价计算与梯度。排查期间直接修改 sparse_ga.py 的尝试在 backend_prepare 被固定源码校验拒绝，失败 run 为 20261127T080645Z_be67408162fb。随后按分支原字节恢复，并在干净环境通过正式回归。
+最终在原版入口和匹配实现上使用独立 cu124 环境完成 A3 [20261127T104543Z_82eb961b5e7a](outputs/scene_a/20261127T104543Z_82eb961b5e7a/run_manifest.json)、X5b [20261127T104437Z_50bc6378e47c](outputs/scene_b/20261127T104437Z_50bc6378e47c/run_manifest.json) 和 C2 [20261127T104634Z_879b41ff1b91](outputs/scene_c/20261127T104634Z_879b41ff1b91/run_manifest.json)。依赖与权重安装顺序见 [SUBMISSION.md](SUBMISSION.md)。

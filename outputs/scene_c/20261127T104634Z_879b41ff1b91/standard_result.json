@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "result_kind": "reconstruction_result",
+  "image_ids": [
+    "03.png",
+    "05.png",
+    "07.png"
+  ],
+  "point_count": 155106,
+  "camera_count": 3,
+  "reference_image_id": "03.png",
+  "scale_status": "unverified",
+  "coordinate_convention": {
+    "handedness": "right",
+    "camera_axes": {
+      "x": "right",
+      "y": "down",
+      "z": "forward"
+    },
+    "vectors": "column",
+    "pose": "camera_to_standard_world",
+    "world_reference": "first_registered_camera_in_manifest_order",
+    "intrinsics_pixels": "processed_image",
+    "dimensions": "H,W",
+    "pixels": "x,y"
+  },
+  "T_standard_world_from_upstream_world": [
+    [
+      0.9980554480987791,
+      0.004344215606439672,
+      0.062177338784771025,
+      0.0043739354352711115
+    ],
+    [
+      -0.006292876210344618,
+      0.9994937612587742,
+      0.031178954612800357,
+      -0.016071911302017513
+    ],
+    [
+      -0.06201043908019468,
+      -0.03150960952800099,
+      0.9975777188475952,
+      1.6636761182695257
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "processed_hw": [
+    [
+      384,
+      512
+    ],
+    [
+      384,
+      512
+    ],
+    [
+      384,
+      512
+    ]
+  ],
+  "source_observation_index_meaning": "zero-based row in each original sparse view; not a pixel coordinate",
+  "availability": {
+    "source_pixels_xy": {
+      "status": "available"
+    },
+    "point_confidence": {
+      "status": "unavailable",
+      "reason": "No validated per-observation reconstruction confidence was supplied"
+    }
+  },
+  "filtering": {
+    "input_count": 155106,
+    "retained_count": 155106,
+    "removed_nonfinite": 0,
+    "removed_confidence": 0,
+    "retained_fraction": 1.0,
+    "per_view": [
+      {
+        "image_id": "03.png",
+        "input_count": 51159,
+        "retained_count": 51159
+      },
+      {
+        "image_id": "05.png",
+        "input_count": 53064,
+        "retained_count": 53064
+      },
+      {
+        "image_id": "07.png",
+        "input_count": 50883,
+        "retained_count": 50883
+      }
+    ],
+    "confidence_field": null,
+    "confidence_threshold": null,
+    "confidence_strategy": "disabled",
+    "threshold_comparison": ">=",
+    "same_mask_for_all_observation_fields": true
+  },
+  "geometry_quality_accepted": false
+}

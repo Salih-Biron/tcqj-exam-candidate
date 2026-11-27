@@ -36,7 +36,7 @@ def bruteforce_reciprocal_nns(A, B, device='cuda', block_size=None, dist='l2'):
     else:
         raise ValueError(f'Unknown {dist=}')
 
-    if block_size is None or (len(A) <= block_size and len(B) <= block_size):
+    if block_size is None or len(A) * len(B) <= block_size**2:
         dists = dist_func(A, B)
         _, nn_A = argmin(dists, dim=1)
         _, nn_B = argmin(dists, dim=0)

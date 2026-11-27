@@ -36,7 +36,7 @@ python scripts/run_reconstruction.py --config configs/scenes/scene_c.yaml
 
 ## 方案边界与未完成验收
 
-- 修正配置后的 `scene_a` 回归 run 尚未提供，不能宣称回归通过。
+- 修正版本的 `scene_a` 回归 run `20261127T130613Z_8cb334c2711f` 已提供并记录于 `BASELINE.md`：配置语义与运行实现指纹和基线一致，成功导出 14,734 行；但 `geometry_quality_accepted=false`、`real_gpu_pipeline_verified=false`、`M2_complete=false` 且尺度未验证，因此不能宣称完整验收或几何质量回归通过。
 - `scene_b` / `scene_c` 输出均没有证明物理尺度；现有 run 的质量验收标记为 false。
 - 目前未验证独立的几何质量指标、scene_b 的视觉重叠、真实完整 GPU / M2 验收。allocator 峰值不代表 GPU 总显存。
 - 运行前预测原文缺失，见 `PREDICTIONS.md`；不能事后伪造预测。

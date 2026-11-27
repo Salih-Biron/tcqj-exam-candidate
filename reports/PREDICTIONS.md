@@ -9,5 +9,6 @@
 | `20261127T123857Z_d58f7fe018a0` | 修正后的 `scene_b`，`subsample=8`、`matching_conf_thr=0.0` | 未提供 / 未在归档材料中找到 | 成功；117,830 点；allocator 峰值 3.258511 GiB；几何验收 false |
 | `20261127T124200Z_37a110d59563` | `subsample=4`、`matching_conf_thr=0.0` | 未提供 / 未在归档材料中找到 | 成功；354,140 点；allocator 峰值 3.259099 GiB；几何验收 false |
 | `20261127T124329Z_00e999719f6d` | `subsample=8`、`matching_conf_thr=0.1` | 未提供 / 未在归档材料中找到 | 成功；117,830 点；allocator 峰值 3.258511 GiB；几何验收 false |
+| `20261127T130613Z_8cb334c2711f` | 修正版本 `scene_a` 回归；`subsample=8`、`matching_conf_thr=0.0` | 本次提供的本地材料未包含可核验的运行前预测原文；不能确认是否另存于云端 | 成功；2 台相机、14,734 行；端到端 31.901832 秒、后端 4.191436 秒、allocator 峰值 3.168217 GiB；几何验收 false，尺度未验证 |
 
-以上观察值的完整配置、耗时、产物路径和解释见 `EXPERIMENTS.md`。运行后的结果不能补作运行前预测。后续 `scene_a` 回归若执行，应在启动前先追加带时间/配置标识的预测，再运行并记录对应 run ID。
+以上 scene_b 观察值的完整配置、耗时、产物路径和解释见 `EXPERIMENTS.md`；scene_a 回归详情见 `BASELINE.md`。运行后的结果不能补作运行前预测。后续实验应在启动前先追加带时间/配置标识的预测，再运行并记录对应 run ID。

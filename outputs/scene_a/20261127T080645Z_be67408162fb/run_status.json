@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "run_id": "20261127T080645Z_be67408162fb",
+  "status": "failed",
+  "error": {
+    "phase": "backend_prepare",
+    "type": "BackendError",
+    "message": "Pinned sparse_ga.py SHA256 differs"
+  },
+  "geometry_quality_accepted": false
+}

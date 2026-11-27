@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "run_id": "20261127T082248Z_e96b0e03e606",
+  "scene_id": "scene_b",
+  "mode": "reconstruction",
+  "status": "failed",
+  "created_at_utc": "2026-11-27T08:22:48.894735+00:00",
+  "started_at_utc": "2026-11-27T08:22:48.903125+00:00",
+  "ended_at_utc": "2026-11-27T08:22:49.017638+00:00",
+  "provenance": {
+    "config_semantic_hash": "2c0569c330c2b0268c88fd6fe3c98f6a2853afeb3ecd250cbb20e9436dea07d9",
+    "dry_run": false,
+    "normal_entry_bound": true,
+    "verification": {
+      "real_gpu_pipeline_verified": false,
+      "M2_complete": false,
+      "geometry_quality_accepted": false
+    },
+    "implementation_sources": {
+      "src/reconlab/__init__.py": "2cd385ba8f98f3ceae9482909bb9772f2977fc856030efa6ac482deb35f064a1",
+      "src/reconlab/backends/__init__.py": "e3b6687f20f041c4588be7909eaf78b77f160093cc1fe4babe49fb24b6547515",
+      "src/reconlab/backends/mast3r.py": "c6ab182a9dce9d6ed0478fcfe37e5164c59381c12ea8365569032eeef5f7eebe",
+      "src/reconlab/backends/probe.py": "ac7cde42166f3937d57b8aee5648cc5ae9aa5229441f9b7bb72251160e5ef0bd",
+      "src/reconlab/backends/sparse_io.py": "27e28dccb250b2aa5ed3517e4d30e34895a62ada25ce5aa4715d38909146e716",
+      "src/reconlab/backends/sparse_pixels.py": "ccc5c257abafa0ebfd7356bb1aa5919d6ecb33551524efdb45a3fb2aa2faf575",
+      "src/reconlab/config.py": "e4e4f4543e743ac13f9928c543abd4eb35710f2dc2b6d352800546619f42299b",
+      "src/reconlab/entry.py": "2426337343517416f2687a12d681aac6b14f7b8cfe993a32ac970e31f78b4ee7",
+      "src/reconlab/exporter.py": "32bd6ccb0ecb2075f75c9ff66b7f00a1e39d9292192ab7bc8878ab4d6307e600",
+      "src/reconlab/image_loader.py": "d0be4e074631017e061a61554375382c8fd4ae7675000ee70ef45c7a9aaa138c",
+      "src/reconlab/pairing.py": "0b4d526e830b817788df8e39e8d3c382164a399fd8f1ccf8b7fe03ef7b142f4c",
+      "src/reconlab/pipeline.py": "b23c2742b61ac7d9241d0a428ac95099847de756bab37fd086ce9da264ad71bd",
+      "src/reconlab/reconstruction_pipeline.py": "ec9aaec053a91300e0c6b2f22b6a636bc3fad50eb2a6576e11f78d8826f265a2",
+      "src/reconlab/results.py": "9affc2fcd4ea47c5b2b8b4ce9dcae0e84f3c1840e81915ca604a2cab3afed5c5",
+      "scripts/run_reconstruction.py": "fa38546778c363ec939364ad89b3a2113863e0ea5ee0a0bb61750ecea7558f36"
+    },
+    "environment": {
+      "python": "3.11.1 (main, Feb  6 2026, 08:59:00) [GCC 13.3.0]",
+      "executable": "/root/.venvs/tcqj-cu124/bin/python",
+      "platform": "Linux-6.6.117-45.14.1.tl4.x86_64-x86_64-with-glibc2.39",
+      "loaded_reconlab_files": {
+        "reconlab": "/workspace/src/reconlab/__init__.py",
+        "reconlab.config": "/workspace/src/reconlab/config.py",
+        "reconlab.pairing": "/workspace/src/reconlab/pairing.py",
+        "reconlab.entry": "/workspace/src/reconlab/entry.py",
+        "reconlab.reconstruction_pipeline": "/workspace/src/reconlab/reconstruction_pipeline.py",
+        "reconlab.pipeline": "/workspace/src/reconlab/pipeline.py"
+      }
+    },
+    "git": {
+      "status": "available",
+      "head": "2ec74ddead7af3bfda73c61d6cdabb3ffc808f88",
+      "branch": "submission/chongbiaoying",
+      "working_tree_status": "M assets/weights.json\n M src/reconlab/entry.py\n M vendor/mast3r/mast3r/fast_nn.py\n?? BASELINE.md\n?? ENVIRONMENT.md\n?? PREDICTIONS.md\n?? core.280213\n?? on\n?? outputs/scene_a/20261127T063938Z_68ce0c2ceace/\n?? outputs/scene_a/20261127T064102Z_73b632ae6236/\n?? outputs/scene_a/20261127T065255Z_0a3e7e955e63/\n?? outputs/scene_a/20261127T065710Z_eada2d261755/\n?? outputs/scene_a/20261127T071230Z_2662f525e9d7/\n?? outputs/scene_a/20261127T071705Z_8cb1cfa944d9/\n?? outputs/scene_a/20261127T072250Z_2406f7f59254/\n?? outputs/scene_a/20261127T073648Z_8f437af8b5b1/\n?? outputs/scene_a/20261127T074327Z_affafbb7a986/\n?? outputs/scene_a/20261127T075041Z_240c88db86fb/\n?? outputs/scene_a/20261127T080403Z_d3a867d8442e/\n?? outputs/scene_a/20261127T080635Z_52c46664bbc9/\n?? outputs/scene_a/20261127T080645Z_be67408162fb/\n?? outputs/scene_a/20261127T081535Z_5fa8a106b294/\n?? outputs/scene_a/20261127T081705Z_fa469ab03a5a/\n?? outputs/scene_b/"
+    }
+  },
+  "phases": [
+    {
+      "name": "configuration",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-27T08:22:48.911008+00:00",
+      "ended_at_utc": "2026-11-27T08:22:48.946177+00:00",
+      "error": null
+    },
+    {
+      "name": "asset_validation",
+      "status": "failed",
+      "started_at_utc": "2026-11-27T08:22:48.954302+00:00",
+      "ended_at_utc": "2026-11-27T08:22:49.008882+00:00",
+      "error": {
+        "phase": "asset_validation",
+        "type": "PairingError",
+        "message": "sequential_window requires manifest capture_sequence; no order is inferred"
+      }
+    },
+    {
+      "name": "image_loading",
+      "status": "pending",
+      "started_at_utc": null,
+      "ended_at_utc": null,
+      "error": null
+    },
+    {
+      "name": "pairing",
+      "status": "pending",
+      "started_at_utc": null,
+      "ended_at_utc": null,
+      "error": null
+    },
+    {
+      "name": "backend_prepare",
+      "status": "pending",
+      "started_at_utc": null,
+      "ended_at_utc": null,
+      "error": null
+    },
+    {
+      "name": "backend_reconstruct",
+      "status": "pending",
+      "started_at_utc": null,
+      "ended_at_utc": null,
+      "error": null
+    },
+    {
+      "name": "backend_close",
+      "status": "pending",
+      "started_at_utc": null,
+      "ended_at_utc": null,
+      "error": null
+    },
+    {
+      "name": "normalize",
+      "status": "pending",
+      "started_at_utc": null,
+      "ended_at_utc": null,
+      "error": null
+    },
+    {
+      "name": "export",
+      "status": "pending",
+      "started_at_utc": null,
+      "ended_at_utc": null,
+      "error": null
+    },
+    {
+      "name": "report",
+      "status": "pending",
+      "started_at_utc": null,
+      "ended_at_utc": null,
+      "error": null
+    }
+  ],
+  "resources": [],
+  "cleanup_errors": [],
+  "persistence_errors": [],
+  "error": {
+    "phase": "asset_validation",
+    "type": "PairingError",
+    "message": "sequential_window requires manifest capture_sequence; no order is inferred"
+  },
+  "artifacts": null,
+  "geometry_quality_accepted": false
+}

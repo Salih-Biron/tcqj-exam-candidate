@@ -48,13 +48,20 @@ def _expected_hash(value, label):
 
 
 def _asset_path(base, raw, scope):
-    if not isinstance(raw, str) or not raw.strip() or Path(raw).is_absolute():
-        raise EntryError(f"Asset path must be a nonempty relative path: {raw!r}")
-    path = (base / raw).resolve()
+    if not isinstance(raw, str) or not raw.strip():
+        raise EntryError(f"Invalid asset path: {raw!r}")
+
+    raw_path = Path(raw)
+
+    path = (raw_path if raw_path.is_absolute() else base / raw_path).resolve()
+    scope = Path(scope).resolve()
+
     if not path.is_relative_to(scope):
         raise EntryError(f"Asset path escapes its permitted directory: {raw}")
+
     if not path.is_file():
         raise EntryError(f"Asset file does not exist: {path}")
+
     return path
 
 

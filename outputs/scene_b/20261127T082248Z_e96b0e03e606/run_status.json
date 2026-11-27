@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "run_id": "20261127T082248Z_e96b0e03e606",
+  "status": "failed",
+  "error": {
+    "phase": "asset_validation",
+    "type": "PairingError",
+    "message": "sequential_window requires manifest capture_sequence; no order is inferred"
+  },
+  "geometry_quality_accepted": false
+}

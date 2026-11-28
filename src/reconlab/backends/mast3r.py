@@ -21,6 +21,7 @@ from .sparse_io import (
     extract_sparse_scene, prepare_vendor_inputs,
 )
 from .sparse_pixels import SparsePixelCapture
+from .sparse_conf import ConfThresholdInjection
 
 VENDOR_MANIFEST_SHA256 = '140d74898111e78251fa6b8ea0be59431587e46b773cfe4fd6f67ace39ec0579'
 IMPORT_FILES = {
@@ -311,10 +312,11 @@ class MASt3RSparseBackend:
                 workspace.emit('alignment_started', cache_directory=cache_relative,
                                directed_item_count=len(inputs.pairs))
                 capture = SparsePixelCapture(self._alignment, inputs)
+                injection = ConfThresholdInjection(capture.alignment, options.matching_conf_thr)
                 started = time.perf_counter()
                 try:
                     with torch.enable_grad(), contextlib.redirect_stdout(log):
-                        scene = capture.alignment(list(inputs.paths), list(inputs.pairs), cache,
+                        scene = injection.alignment(list(inputs.paths), list(inputs.pairs), cache,
                                                 self._model, **settings, opt_pp=False, dtype=torch.float32)
                     if device.type == 'cuda':
                         torch.cuda.synchronize(device)

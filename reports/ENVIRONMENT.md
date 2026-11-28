@@ -2,8 +2,6 @@
 
 ## 云端运行证据
 
-以下仅记录归档 run 明确写入的信息，不把云端状态当作本机环境检测结果：
-
 - 证据来源：`outputs/scene_b/20261127T123857Z_d58f7fe018a0/run_manifest.json` 与 `backend_result.json`。
 - 操作系统：Linux，内核标识 `Linux-6.6.117-45.14.1.tl4.x86_64`。
 - Python：3.11.1，解释器记录为 `/root/.pyenv/versions/3.11.1/bin/python3`。

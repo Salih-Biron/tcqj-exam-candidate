@@ -25,7 +25,6 @@
 | `20261127T123857Z_d58f7fe018a0` | 8 | 0.0 | 16.141949 | 54.498558 | 3.258511 | 117,830 | 0.0236700699 / 0.9719859362 | succeeded / false | `outputs/scene_b/20261127T123857Z_d58f7fe018a0/artifacts/scene.ply`、`cameras.json`、`point_sources.npz` |
 | `20261127T124329Z_00e999719f6d` | 8 | 0.1 | 15.640334 | 46.281407 | 3.258511 | 117,830 | 0.0236700699 / 0.9719859362 | succeeded / false | `outputs/scene_b/20261127T124329Z_00e999719f6d/artifacts/scene.ply`、`cameras.json`、`point_sources.npz` |
 
-\* 端到端秒数为 manifest 起止时间戳的差值，并非独立的性能基准。
 
 ## 解释和限制
 

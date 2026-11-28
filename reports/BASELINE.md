@@ -52,4 +52,4 @@
 
 回归 run 的 `run_manifest.json` 仍标记 `real_gpu_pipeline_verified=false`、`M2_complete=false`、`geometry_quality_accepted=false`；后端指纹观察到模型设备为 `cuda:0`、设备名称为 Tesla T4，但这不能覆盖独立验收标记。点云及其他产物列于 `outputs/scene_a/20261127T130613Z_8cb334c2711f/artifacts/artifacts.json`，包括 `scene.ply`、`cameras.json`、`point_sources.npz`。这些读回/产物检查也不构成几何质量或尺度验收。
 
-因此可以记录配置及运行流程在该次 run 中执行成功、计数与基线相同；不能据此宣称完整回归、GPU/M2 验收、几何质量或物理尺度通过。运行前预测是否曾在云端另行保存，当前提供的本地材料无法确认，详见 `PREDICTIONS.md`。
+因此可以记录配置及运行流程在该次 run 中执行成功、计数与基线相同；不能据此宣称完整回归、GPU/M2 验收、几何质量或物理尺度通过。

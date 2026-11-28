@@ -1,16 +1,17 @@
 # 提交与复现
 
+提交人：张富虹；考核分支：`submission/张富虹`。
+
 完成了 CloudStudio T4 上的环境配置、A基线、B诊断/参数实验、配置修复、A回归和C迁移。原始图像、数据manifest和模型权重内容均不变。所有正式结论指向 `evidence/official-runs.json` 中的9次真实运行；原始产物保存在对应 `outputs/<scene>/<run_id>/`。
 
 ## 从干净环境复现
 
-在具备Tesla T4 16GB、可用驱动、Python 3.11的Linux环境执行。随交付包提供的 `tcqj-delivery.bundle` 包含本次最终代码、报告和产物。先从该快照克隆，确保取得新增的锁定依赖和修复配置；只克隆上游main并新建空分支不会取得本次改动。`<你的名字>` 替换为考核要求的姓名或已认可标识。
+在具备Tesla T4 16GB、可用驱动、Python 3.11的Linux环境执行。随交付包提供的 `tcqj-delivery.bundle` 包含本次最终代码、报告和产物。先从该快照克隆，确保取得新增的锁定依赖和修复配置；只克隆上游main并新建空分支不会取得本次改动。
 
 ```bash
 # 将路径替换为已下载的交付bundle；该bundle明确包含下列工作分支。
-git clone --branch work/t4-preparation /path/to/tcqj-delivery.bundle tcqj-exam-candidate
+git clone --branch 'submission/张富虹' /path/to/tcqj-delivery.bundle tcqj-exam-candidate
 cd tcqj-exam-candidate
-git switch -c submission/<你的名字>
 python3 -m venv /tmp/tcqj-repro311
 . /tmp/tcqj-repro311/bin/activate
 python -m pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
@@ -82,6 +83,6 @@ python scripts/evaluate_cameras.py outputs/scene_c/<新run_id>
 7. scene_c的03/05/07与B相同编号图片的SHA256一致，是B图片子集；本次迁移证明同方案在较少视图上可运行，**不能证明在独立新场景上的泛化**。
 8. torch2.10/cu128预装组合存在本机特定形状GEMM故障；使用其他环境时应先跑最小算子与正式A，不假定任意新版本兼容。
 
-最终分支名需使用考生标识。GitHub网络可访问与拥有远程推送凭据是两回事；交付文件和本地Git提交可独立核验，远端提交状态以实际push结果为准。
+最终分支名为 `submission/张富虹`。GitHub网络可访问与拥有远程推送凭据是两回事；交付文件和本地Git提交可独立核验，远端提交状态以实际push结果为准。
 
 交付完整性可在仓库根目录运行 `python evidence/verify_delivery.py` 核对；无需GPU或权重，检查9次正式运行的成功状态、证据文件摘要和点来源行数，以及12个原始图片条目的摘要。可视化见 `evidence/scene-b-quality.png` 和 `evidence/scene-c-cloud.png`；绘图脚本另需安装matplotlib，该包不属于重建依赖。

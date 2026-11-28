@@ -1,7 +1,7 @@
 # NOTE: this file intentionally declares no package index.
-# The default PyPI torch wheel is the CPU build.
-torch>=2.1
-torchvision>=0.16
+# Install this tested pair from https://download.pytorch.org/whl/cu121 first.
+torch==2.5.1
+torchvision==0.20.1
 numpy
 scipy
 Pillow
@@ -11,3 +11,4 @@ roma
 tqdm
 packaging
 huggingface-hub
+PyYAML

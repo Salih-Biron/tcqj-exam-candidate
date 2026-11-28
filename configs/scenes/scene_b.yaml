@@ -6,8 +6,8 @@ scene:
   id: scene_b
   manifest: ../../data/scene_b/manifest.json
 pairing:
-  strategy: explicit
+  strategy: complete
 backend:
-  subsample: 4
+  subsample: 8
 output:
   root: ../../outputs

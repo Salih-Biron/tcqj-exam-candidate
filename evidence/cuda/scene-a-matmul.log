@@ -1,0 +1,146 @@
+before (15526002688, 15636037632)
+本次输出目录： /workspace/outputs/scene_a/20261128T070010Z_7c4fb6faacf7
+校验实际权重文件 SHA256……
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+/workspace/vendor/mast3r/dust3r/dust3r/cloud_opt/base_opt.py:275: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+... loading model from /workspace/checkpoints/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth
+instantiating : AsymmetricMASt3R(enc_depth=24, dec_depth=12, enc_embed_dim=1024, dec_embed_dim=768, enc_num_heads=16, dec_num_heads=12, pos_embed='RoPE100',img_size=(512, 512), head_type='catmlp+dpt', output_mode='pts3d+desc24', depth_mode=('exp', -inf, inf), conf_mode=('exp', 1, inf), patch_embed_cls='PatchEmbedDust3R', two_confs=True, desc_conf_mode=('exp', 0, inf), landscape_only=False)
+<All keys matched successfully>
+
+  0%|          | 0/2 [00:00<?, ?it/s]/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py:631: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+
+  0%|          | 0/2 [00:01<?, ?it/s]
+FAILED_MATMUL torch.Size([8, 24]) torch.Size([24, 196608]) (24, 1) (196608, 1) torch.float32 torch.float32 cuda:0 cuda:0 (11830820864, 15636037632)
+
+Traceback (most recent call last):
+  File "/tmp/tcqj-trace-matmul.py", line 19, in <module>
+    ReconstructionPipeline(Path('/workspace')).run(cfg)
+  File "/workspace/src/reconlab/reconstruction_pipeline.py", line 110, in run
+    result = backend.reconstruct(batch, graph, options, workspace)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/reconlab/backends/mast3r.py", line 317, in reconstruct
+    scene = capture.alignment(list(inputs.paths), list(inputs.pairs), cache,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 133, in sparse_global_alignment
+    pairs, cache_path = forward_mast3r(pairs_in, model,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pyenv/versions/3.11.1/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 605, in forward_mast3r
+    corres = extract_correspondences(descs, qonfs, device=device, subsample=subsample)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 663, in extract_correspondences
+    nn1to2 = fast_reciprocal_NNs(A, B, subsample_or_initxy1=subsample, ret_xy=False, **opt)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/fast_nn.py", line 157, in fast_reciprocal_NNs
+    _, xy1[notyet] = to_numpy(tree1.query(pts2[xy2[notyet]], **matcher_kw))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/fast_nn.py", line 82, in query
+    nnA, nnB = bruteforce_reciprocal_nns(queries, self.db_pts, device=self.device, **kw)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pyenv/versions/3.11.1/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/fast_nn.py", line 40, in bruteforce_reciprocal_nns
+    dists = dist_func(A, B)
+            ^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/fast_nn.py", line 31, in dist_func
+    return A @ B.T
+           ~~^~~~~
+  File "/tmp/tcqj-trace-matmul.py", line 10, in matmul
+    return old_matmul(a,b)
+           ^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+|===========================================================================|
+|                  PyTorch CUDA memory summary, device ID 0                 |
+|---------------------------------------------------------------------------|
+|            CUDA OOMs: 0            |        cudaMalloc retries: 0         |
+|===========================================================================|
+|        Metric         | Cur Usage  | Peak Usage | Tot Alloc  | Tot Freed  |
+|---------------------------------------------------------------------------|
+| Allocated memory      |   2734 MiB |   3244 MiB |  44273 MiB |  41538 MiB |
+|       from large pool |   2715 MiB |   3224 MiB |  43777 MiB |  41061 MiB |
+|       from small pool |     18 MiB |     22 MiB |    495 MiB |    476 MiB |
+|---------------------------------------------------------------------------|
+| Active memory         |   2734 MiB |   3244 MiB |  44273 MiB |  41538 MiB |
+|       from large pool |   2715 MiB |   3224 MiB |  43777 MiB |  41061 MiB |
+|       from small pool |     18 MiB |     22 MiB |    495 MiB |    476 MiB |
+|---------------------------------------------------------------------------|
+| Requested memory      |   2723 MiB |   3232 MiB |  43532 MiB |  40809 MiB |
+|       from large pool |   2704 MiB |   3212 MiB |  43037 MiB |  40333 MiB |
+|       from small pool |     18 MiB |     22 MiB |    494 MiB |    475 MiB |
+|---------------------------------------------------------------------------|
+| GPU reserved memory   |   2984 MiB |   3496 MiB |   3496 MiB | 524288 KiB |
+|       from large pool |   2962 MiB |   3468 MiB |   3468 MiB | 518144 KiB |
+|       from small pool |     22 MiB |     28 MiB |     28 MiB |   6144 KiB |
+|---------------------------------------------------------------------------|
+| Non-releasable memory | 255509 KiB | 350355 KiB |  30143 MiB |  29894 MiB |
+|       from large pool | 252288 KiB | 346112 KiB |  29284 MiB |  29038 MiB |
+|       from small pool |   3221 KiB |   6845 KiB |    858 MiB |    855 MiB |
+|---------------------------------------------------------------------------|
+| Allocations           |    1033    |    1071    |   12176    |   11143    |
+|       from large pool |     349    |     384    |    4826    |    4477    |
+|       from small pool |     684    |     697    |    7350    |    6666    |
+|---------------------------------------------------------------------------|
+| Active allocs         |    1033    |    1071    |   12176    |   11143    |
+|       from large pool |     349    |     384    |    4826    |    4477    |
+|       from small pool |     684    |     697    |    7350    |    6666    |
+|---------------------------------------------------------------------------|
+| GPU reserved segments |     148    |     157    |     157    |       9    |
+|       from large pool |     137    |     143    |     143    |       6    |
+|       from small pool |      11    |      14    |      14    |       3    |
+|---------------------------------------------------------------------------|
+| Non-releasable allocs |      70    |      77    |    6360    |    6290    |
+|       from large pool |      58    |      65    |    2984    |    2926    |
+|       from small pool |      12    |      17    |    3376    |    3364    |
+|---------------------------------------------------------------------------|
+| Oversize allocations  |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize GPU segments |       0    |       0    |       0    |       0    |
+|===========================================================================|
+
+after (12367691776, 15636037632)
+Traceback (most recent call last):
+  File "/tmp/tcqj-trace-matmul.py", line 19, in <module>
+    ReconstructionPipeline(Path('/workspace')).run(cfg)
+  File "/workspace/src/reconlab/reconstruction_pipeline.py", line 110, in run
+    result = backend.reconstruct(batch, graph, options, workspace)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/src/reconlab/backends/mast3r.py", line 317, in reconstruct
+    scene = capture.alignment(list(inputs.paths), list(inputs.pairs), cache,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 133, in sparse_global_alignment
+    pairs, cache_path = forward_mast3r(pairs_in, model,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pyenv/versions/3.11.1/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 605, in forward_mast3r
+    corres = extract_correspondences(descs, qonfs, device=device, subsample=subsample)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/cloud_opt/sparse_ga.py", line 663, in extract_correspondences
+    nn1to2 = fast_reciprocal_NNs(A, B, subsample_or_initxy1=subsample, ret_xy=False, **opt)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/fast_nn.py", line 157, in fast_reciprocal_NNs
+    _, xy1[notyet] = to_numpy(tree1.query(pts2[xy2[notyet]], **matcher_kw))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/fast_nn.py", line 82, in query
+    nnA, nnB = bruteforce_reciprocal_nns(queries, self.db_pts, device=self.device, **kw)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pyenv/versions/3.11.1/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/fast_nn.py", line 40, in bruteforce_reciprocal_nns
+    dists = dist_func(A, B)
+            ^^^^^^^^^^^^^^^
+  File "/workspace/vendor/mast3r/mast3r/fast_nn.py", line 31, in dist_func
+    return A @ B.T
+           ~~^~~~~
+  File "/tmp/tcqj-trace-matmul.py", line 10, in matmul
+    return old_matmul(a,b)
+           ^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+

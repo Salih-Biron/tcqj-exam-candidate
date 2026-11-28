@@ -1,0 +1,72 @@
+{
+  "comparisons": [
+    {
+      "scene": "scene_a",
+      "baseline": "20261128T073517Z_b17bb252282a",
+      "regression": "20261128T074535Z_acf3ac97814b",
+      "point_count_same": true,
+      "point_max_abs": 0.0,
+      "K_max_abs": 0.0,
+      "pose_max_abs": 0.0
+    },
+    {
+      "scene": "scene_b",
+      "baseline": "20261128T074046Z_4bd1da00f047",
+      "regression": "20261128T074611Z_fbc42d0078df",
+      "point_count_same": true,
+      "point_max_abs": 0.0,
+      "K_max_abs": 0.0,
+      "pose_max_abs": 0.0
+    }
+  ],
+  "verified_inputs": [
+    {
+      "file": "data/scene_a/01.png",
+      "sha256": "faac2229960a9798a19e8fd6d4b3aa97dc75304eb97380ff4dc8bbb7b4da720a"
+    },
+    {
+      "file": "data/scene_a/02.png",
+      "sha256": "935618e17b27a4f48166e9354dd37c630fcf55082850024c559d4dc5e443cc2b"
+    },
+    {
+      "file": "data/scene_b/01.png",
+      "sha256": "663aa849124e29811b442b21f9db3f248ee604b13a7861ef4ff192b5eff9581a"
+    },
+    {
+      "file": "data/scene_b/02.png",
+      "sha256": "24b75da0446964771ec5a55d3dfd4a5394adad41e303153e0d96d2281d4da911"
+    },
+    {
+      "file": "data/scene_b/03.png",
+      "sha256": "387537a8f8998be745a54217aef2430b4dd22da2c09e888f451aa06f1b1c3f96"
+    },
+    {
+      "file": "data/scene_b/04.png",
+      "sha256": "46d118cea07d7d7c68713a90bbf3d92a642f516807d127c7f926f6926c5b5d15"
+    },
+    {
+      "file": "data/scene_b/05.png",
+      "sha256": "397e12afcd9fdd7983862cf017da6ae818df1b822f33061a42f79f15410a360c"
+    },
+    {
+      "file": "data/scene_b/06.png",
+      "sha256": "26a5d4ea05addbfc3655945cd6ff8b2061ada4f99a4212cf9e3aedd2891a285f"
+    },
+    {
+      "file": "data/scene_b/07.png",
+      "sha256": "0801efa4d3667ff660635e4db801d9e1c73850c8b156136f54d28f4ac6299fb2"
+    },
+    {
+      "file": "data/scene_c/03.png",
+      "sha256": "387537a8f8998be745a54217aef2430b4dd22da2c09e888f451aa06f1b1c3f96"
+    },
+    {
+      "file": "data/scene_c/05.png",
+      "sha256": "397e12afcd9fdd7983862cf017da6ae818df1b822f33061a42f79f15410a360c"
+    },
+    {
+      "file": "data/scene_c/07.png",
+      "sha256": "0801efa4d3667ff660635e4db801d9e1c73850c8b156136f54d28f4ac6299fb2"
+    }
+  ]
+}

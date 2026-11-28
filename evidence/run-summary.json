@@ -1,0 +1,3259 @@
+[
+  {
+    "scene": "scene_a",
+    "run_id": "20261128T060013Z_ac5d4539dae2",
+    "status": "failed",
+    "error": {
+      "phase": "asset_validation",
+      "type": "EntryError",
+      "message": "Asset path must be a nonempty relative path: '/workspace/OLD-INSTANCE/checkpoints/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth'"
+    },
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_a",
+        "manifest": "/workspace/data/scene_a/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    }
+  },
+  {
+    "scene": "scene_a",
+    "run_id": "20261128T065235Z_439df143c440",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_a",
+        "manifest": "/workspace/data/scene_a/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    }
+  },
+  {
+    "scene": "scene_a",
+    "run_id": "20261128T065245Z_83073c6cf617",
+    "status": "failed",
+    "error": {
+      "phase": "backend_reconstruct",
+      "type": "RuntimeError",
+      "message": "CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`"
+    },
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_a",
+        "manifest": "/workspace/data/scene_a/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    }
+  },
+  {
+    "scene": "scene_a",
+    "run_id": "20261128T065754Z_7b6bdae2be6e",
+    "status": "failed",
+    "error": {
+      "phase": "backend_reconstruct",
+      "type": "RuntimeError",
+      "message": "CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`"
+    },
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_a",
+        "manifest": "/workspace/data/scene_a/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    }
+  },
+  {
+    "scene": "scene_a",
+    "run_id": "20261128T070010Z_7c4fb6faacf7",
+    "status": "failed",
+    "error": {
+      "phase": "backend_reconstruct",
+      "type": "RuntimeError",
+      "message": "CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`"
+    },
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_a",
+        "manifest": "/workspace/data/scene_a/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    }
+  },
+  {
+    "scene": "scene_a",
+    "run_id": "20261128T072525Z_caf9f2e9035b",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_a",
+        "manifest": "/workspace/data/scene_a/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 14734,
+    "cameras": 2,
+    "seconds": 34.832635,
+    "reconstruct_seconds": 5.505272990092635,
+    "peak_gib": 3.1682167053222656,
+    "edges": 1,
+    "per_image": [
+      7367,
+      7367
+    ],
+    "losses": [
+      0.00931588001549244,
+      0.30669575929641724
+    ],
+    "quality": {
+      "run_id": "20261128T072525Z_caf9f2e9035b",
+      "opencv_version": "4.13.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 74,
+          "ratio_test_matches": 99,
+          "homography_inlier_fraction": 0.5454545454545454,
+          "median_sampson_px": 0.08235301439329237
+        }
+      ],
+      "median_of_pair_medians_px": 0.08235301439329237
+    }
+  },
+  {
+    "scene": "scene_a",
+    "run_id": "20261128T073517Z_b17bb252282a",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_a",
+        "manifest": "/workspace/data/scene_a/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 14734,
+    "cameras": 2,
+    "seconds": 34.063199,
+    "reconstruct_seconds": 5.200089226011187,
+    "peak_gib": 3.1672401428222656,
+    "edges": 1,
+    "per_image": [
+      7367,
+      7367
+    ],
+    "losses": [
+      0.00931589212268591,
+      0.30670562386512756
+    ],
+    "quality": {
+      "run_id": "20261128T073517Z_b17bb252282a",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 74,
+          "ratio_test_matches": 99,
+          "homography_inlier_fraction": 0.5454545454545454,
+          "median_sampson_px": 0.08022508756816352
+        }
+      ],
+      "median_of_pair_medians_px": 0.08022508756816352
+    }
+  },
+  {
+    "scene": "scene_a",
+    "run_id": "20261128T074535Z_acf3ac97814b",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_a",
+        "manifest": "/workspace/data/scene_a/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 14734,
+    "cameras": 2,
+    "seconds": 32.536814,
+    "reconstruct_seconds": 4.229084819089621,
+    "peak_gib": 3.1672401428222656,
+    "edges": 1,
+    "per_image": [
+      7367,
+      7367
+    ],
+    "losses": [
+      0.00931589212268591,
+      0.30670562386512756
+    ],
+    "quality": {
+      "run_id": "20261128T074535Z_acf3ac97814b",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 74,
+          "ratio_test_matches": 99,
+          "homography_inlier_fraction": 0.5454545454545454,
+          "median_sampson_px": 0.08022508756816352
+        }
+      ],
+      "median_of_pair_medians_px": 0.08022508756816352
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T072603Z_0de21e1b9865",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "explicit"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 4,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 354140,
+    "cameras": 7,
+    "seconds": 57.341966,
+    "reconstruct_seconds": 26.98637344269082,
+    "peak_gib": 3.2590994834899902,
+    "edges": 6,
+    "per_image": [
+      33272,
+      65992,
+      59716,
+      54294,
+      54069,
+      56784,
+      30013
+    ],
+    "losses": [
+      0.022823568433523178,
+      0.8855332732200623
+    ],
+    "quality": {
+      "run_id": "20261128T072603Z_0de21e1b9865",
+      "opencv_version": "4.13.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 0.2930635408054981
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 0.5390274992807303
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 0.41782688082635167
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 0.32067276183730775
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.7779830937484367
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 1.9200222192582912
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 0.5867078097848645
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 0.6944674642619488
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 0.37823253782063493
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 0.8602464391911141
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 2.406180824151771
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 0.8282344981076114
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.5410144066034782
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 1.2721760671321305
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 3.0252340962682234
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 0.28075772260811094
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.36243925616911554
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 1.6808013432122912
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 0.7888218582834675
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 2.5010175924844718
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 2.7490247331987767
+        }
+      ],
+      "median_of_pair_medians_px": 0.7779830937484367
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T072922Z_9e20280ff368",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 4,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 1221896,
+    "cameras": 7,
+    "seconds": 113.470015,
+    "reconstruct_seconds": 80.51196023589,
+    "peak_gib": 3.2618889808654785,
+    "edges": 21,
+    "per_image": [
+      182986,
+      184396,
+      168557,
+      175890,
+      162503,
+      183615,
+      163949
+    ],
+    "losses": [
+      0.022955453023314476,
+      0.927552342414856
+    ],
+    "quality": {
+      "run_id": "20261128T072922Z_9e20280ff368",
+      "opencv_version": "4.13.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 0.2702384965210092
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 0.4808317776348895
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 0.3381088738593969
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 0.34778371768213573
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.2738109045248237
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 0.3851987714893498
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 0.6054851750858644
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 0.23615711447348608
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 0.2743974642472166
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 0.3735491503682593
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 0.44368922560927526
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 0.565558828556116
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.38671695159432223
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 0.45909371201697613
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 0.3226045916277187
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 0.29017581373136886
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.4294816471593499
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 0.3486151271125825
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 0.5957229869211736
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 0.5751522837315467
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 0.8014427359154037
+        }
+      ],
+      "median_of_pair_medians_px": 0.3851987714893498
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T073118Z_dfb8fa882852",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "explicit"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 117830,
+    "cameras": 7,
+    "seconds": 52.780362,
+    "reconstruct_seconds": 17.09834938775748,
+    "peak_gib": 3.2585105895996094,
+    "edges": 6,
+    "per_image": [
+      9924,
+      20064,
+      19682,
+      19281,
+      19047,
+      19570,
+      10262
+    ],
+    "losses": [
+      0.023670069873332977,
+      0.971985936164856
+    ],
+    "quality": {
+      "run_id": "20261128T073118Z_dfb8fa882852",
+      "opencv_version": "4.13.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 0.2993626013043075
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 0.6398533657028629
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 0.4317196635271627
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 0.3881465946837522
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.9264971764329673
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 2.16067989836461
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 0.6326625606978978
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 0.9478104475032882
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 0.41916743528849065
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 0.9408679030729119
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 2.2684765070924637
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 1.2284453542388147
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.5021911008189265
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 1.511724677575828
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 2.9727351907803845
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 0.2745613745758862
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.4016779650435205
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 1.2605007481009947
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 1.137303012669311
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 2.2506052656166307
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 2.7505374689243296
+        }
+      ],
+      "median_of_pair_medians_px": 0.9408679030729119
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T073215Z_f09e4a7871a6",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "explicit"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 4,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 5.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 354140,
+    "cameras": 7,
+    "seconds": 61.815584,
+    "reconstruct_seconds": 27.226053142920136,
+    "peak_gib": 3.2590994834899902,
+    "edges": 6,
+    "per_image": [
+      33272,
+      65992,
+      59716,
+      54294,
+      54069,
+      56784,
+      30013
+    ],
+    "losses": [
+      0.00043121413909830153,
+      0.00025181437376886606
+    ],
+    "quality": {
+      "run_id": "20261128T073215Z_f09e4a7871a6",
+      "opencv_version": "4.13.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 1.4857340210844572
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 2.09920219941486
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 5.269584366026427
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 3.5945504426265753
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.7893247042757949
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 5.911591764626681
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 1.093201680301354
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 4.1055208972360395
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 5.041523155535337
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 1.6645803846055949
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 5.991949512529074
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 4.679489397049143
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 5.483125128586186
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 3.160022002089402
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 6.810197962219825
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 1.6655048368373615
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.9595772793820129
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 1.87053321525373
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 3.4552514945700525
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 3.705682491340272
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 2.2208489131555704
+        }
+      ],
+      "median_of_pair_medians_px": 3.4552514945700525
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T073553Z_5041f7e12b4b",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "explicit"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 4,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 354140,
+    "cameras": 7,
+    "seconds": 57.031783,
+    "reconstruct_seconds": 26.365736270789057,
+    "peak_gib": 3.2581229209899902,
+    "edges": 6,
+    "per_image": [
+      33272,
+      65992,
+      59716,
+      54294,
+      54069,
+      56784,
+      30013
+    ],
+    "losses": [
+      0.022823559120297432,
+      0.8854624032974243
+    ],
+    "quality": {
+      "run_id": "20261128T073553Z_5041f7e12b4b",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 0.29361357351804424
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 0.5386136933504855
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 0.4216298618296439
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 0.3188484390501201
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.7712862541418571
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 1.9133376042150692
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 0.5820729617457586
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 0.7032902153008498
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 0.3746303869544244
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 0.8591907642957761
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 2.4204349048099667
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 0.8329430509153729
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.536699256198012
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 1.2630078992117943
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 3.0398228032764516
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 0.27912431316663255
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.3627228102869256
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 1.6870072839850792
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 0.7871533706719311
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 2.511517364813274
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 2.7515650359661334
+        }
+      ],
+      "median_of_pair_medians_px": 0.7712862541418571
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T073653Z_e1e4d76cba11",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 4,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 1221896,
+    "cameras": 7,
+    "seconds": 115.048911,
+    "reconstruct_seconds": 80.3927951855585,
+    "peak_gib": 3.2609124183654785,
+    "edges": 21,
+    "per_image": [
+      182986,
+      184396,
+      168557,
+      175890,
+      162503,
+      183615,
+      163949
+    ],
+    "losses": [
+      0.02295544557273388,
+      0.9275586605072021
+    ],
+    "quality": {
+      "run_id": "20261128T073653Z_e1e4d76cba11",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 0.27340333120870197
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 0.486923115615071
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 0.3380682591427445
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 0.3416232338815785
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.2736839415298573
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 0.3856708253888673
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 0.6098636084566901
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 0.2375919076064595
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 0.2726089331479881
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 0.37934013723584803
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 0.4438181908465192
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 0.558769290828598
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.38684759520742895
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 0.45696192078329645
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 0.31961480507727236
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 0.29025846057752525
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.42759372037308596
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 0.35273634560452705
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 0.6001874808438437
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 0.5714121857351158
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 0.8033308266659631
+        }
+      ],
+      "median_of_pair_medians_px": 0.3856708253888673
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T073851Z_209d0d781ce5",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "explicit"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 117830,
+    "cameras": 7,
+    "seconds": 46.702439,
+    "reconstruct_seconds": 16.618217223789543,
+    "peak_gib": 3.2575340270996094,
+    "edges": 6,
+    "per_image": [
+      9924,
+      20064,
+      19682,
+      19281,
+      19047,
+      19570,
+      10262
+    ],
+    "losses": [
+      0.023670058697462082,
+      0.9720074534416199
+    ],
+    "quality": {
+      "run_id": "20261128T073851Z_209d0d781ce5",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 0.30100259483395414
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 0.6249395077334023
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 0.43224009520901185
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 0.39106874700301003
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.9261563975867109
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 2.136537252976365
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 0.6445326132195605
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 0.9488562633890602
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 0.4059760267061551
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 0.9418266484183268
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 2.271638724672383
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 1.2312086988038695
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.5038470665316352
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 1.516238891678268
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 2.9745445544053455
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 0.2768983530351473
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.39974864892149087
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 1.2622389219252597
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 1.1348815125805625
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 2.253907225670755
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 2.751593834544275
+        }
+      ],
+      "median_of_pair_medians_px": 0.9418266484183268
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T073940Z_82acb9416334",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "explicit"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 4,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 5.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 354140,
+    "cameras": 7,
+    "seconds": 62.908695,
+    "reconstruct_seconds": 29.802221797872335,
+    "peak_gib": 3.2581229209899902,
+    "edges": 6,
+    "per_image": [
+      33272,
+      65992,
+      59716,
+      54294,
+      54069,
+      56784,
+      30013
+    ],
+    "losses": [
+      0.0004312142264097929,
+      0.0002518310211598873
+    ],
+    "quality": {
+      "run_id": "20261128T073940Z_82acb9416334",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 1.4758706577536367
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 2.093959814840511
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 5.267812191848692
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 3.6018937569975757
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.7842347442296045
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 5.907148884930658
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 1.0733520784899628
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 4.106409856744029
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 5.019981474968075
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 1.6595400113090555
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 6.0001666827020115
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 4.658972544928206
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 5.47111886347499
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 3.159041677816565
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 6.805496338928776
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 1.645217357526866
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.957993130448451
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 1.8671079666937664
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 3.4185621592671214
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 3.6907806022953453
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 2.227439098332228
+        }
+      ],
+      "median_of_pair_medians_px": 3.4185621592671214
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T074046Z_4bd1da00f047",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 405464,
+    "cameras": 7,
+    "seconds": 75.031121,
+    "reconstruct_seconds": 44.60445447685197,
+    "peak_gib": 3.260326385498047,
+    "edges": 21,
+    "per_image": [
+      57543,
+      58235,
+      57875,
+      59528,
+      55834,
+      58847,
+      57602
+    ],
+    "losses": [
+      0.02432805299758911,
+      1.0407922267913818
+    ],
+    "quality": {
+      "run_id": "20261128T074046Z_4bd1da00f047",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 0.28814700973323365
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 0.4964490875672875
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 0.37537939002729204
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 0.3717338110921318
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.2927804490846646
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 0.4837539724706065
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 0.5961038260244778
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 0.2903359615007668
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 0.282158605611032
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 0.41452257534533776
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 0.5356860764145073
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 0.6832696350667644
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.426552035039022
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 0.5193654038713367
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 0.3721642030518768
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 0.31405211916461206
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.44955922701632
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 0.4092626622714719
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 1.0303236478844744
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 0.592284348750134
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 1.077600288484582
+        }
+      ],
+      "median_of_pair_medians_px": 0.426552035039022
+    }
+  },
+  {
+    "scene": "scene_b",
+    "run_id": "20261128T074611Z_fbc42d0078df",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_b",
+        "manifest": "/workspace/data/scene_b/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 405464,
+    "cameras": 7,
+    "seconds": 74.146986,
+    "reconstruct_seconds": 43.85002444172278,
+    "peak_gib": 3.260326385498047,
+    "edges": 21,
+    "per_image": [
+      57543,
+      58235,
+      57875,
+      59528,
+      55834,
+      58847,
+      57602
+    ],
+    "losses": [
+      0.02432805299758911,
+      1.0407922267913818
+    ],
+    "quality": {
+      "run_id": "20261128T074611Z_fbc42d0078df",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "01.png",
+            "02.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3620689655172414,
+          "median_sampson_px": 0.28814700973323365
+        },
+        {
+          "pair": [
+            "01.png",
+            "03.png"
+          ],
+          "count": 169,
+          "ratio_test_matches": 236,
+          "homography_inlier_fraction": 0.326271186440678,
+          "median_sampson_px": 0.4964490875672875
+        },
+        {
+          "pair": [
+            "01.png",
+            "04.png"
+          ],
+          "count": 166,
+          "ratio_test_matches": 241,
+          "homography_inlier_fraction": 0.2572614107883817,
+          "median_sampson_px": 0.37537939002729204
+        },
+        {
+          "pair": [
+            "01.png",
+            "05.png"
+          ],
+          "count": 195,
+          "ratio_test_matches": 267,
+          "homography_inlier_fraction": 0.2209737827715356,
+          "median_sampson_px": 0.3717338110921318
+        },
+        {
+          "pair": [
+            "01.png",
+            "06.png"
+          ],
+          "count": 182,
+          "ratio_test_matches": 257,
+          "homography_inlier_fraction": 0.26459143968871596,
+          "median_sampson_px": 0.2927804490846646
+        },
+        {
+          "pair": [
+            "01.png",
+            "07.png"
+          ],
+          "count": 171,
+          "ratio_test_matches": 243,
+          "homography_inlier_fraction": 0.27983539094650206,
+          "median_sampson_px": 0.4837539724706065
+        },
+        {
+          "pair": [
+            "02.png",
+            "03.png"
+          ],
+          "count": 217,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3793103448275862,
+          "median_sampson_px": 0.5961038260244778
+        },
+        {
+          "pair": [
+            "02.png",
+            "04.png"
+          ],
+          "count": 204,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.37809187279151946,
+          "median_sampson_px": 0.2903359615007668
+        },
+        {
+          "pair": [
+            "02.png",
+            "05.png"
+          ],
+          "count": 199,
+          "ratio_test_matches": 289,
+          "homography_inlier_fraction": 0.3217993079584775,
+          "median_sampson_px": 0.282158605611032
+        },
+        {
+          "pair": [
+            "02.png",
+            "06.png"
+          ],
+          "count": 207,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.31802120141342755,
+          "median_sampson_px": 0.41452257534533776
+        },
+        {
+          "pair": [
+            "02.png",
+            "07.png"
+          ],
+          "count": 212,
+          "ratio_test_matches": 281,
+          "homography_inlier_fraction": 0.30604982206405695,
+          "median_sampson_px": 0.5356860764145073
+        },
+        {
+          "pair": [
+            "03.png",
+            "04.png"
+          ],
+          "count": 178,
+          "ratio_test_matches": 262,
+          "homography_inlier_fraction": 0.366412213740458,
+          "median_sampson_px": 0.6832696350667644
+        },
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.426552035039022
+        },
+        {
+          "pair": [
+            "03.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 274,
+          "homography_inlier_fraction": 0.4635036496350365,
+          "median_sampson_px": 0.5193654038713367
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 0.3721642030518768
+        },
+        {
+          "pair": [
+            "04.png",
+            "05.png"
+          ],
+          "count": 205,
+          "ratio_test_matches": 283,
+          "homography_inlier_fraction": 0.3462897526501767,
+          "median_sampson_px": 0.31405211916461206
+        },
+        {
+          "pair": [
+            "04.png",
+            "06.png"
+          ],
+          "count": 184,
+          "ratio_test_matches": 276,
+          "homography_inlier_fraction": 0.427536231884058,
+          "median_sampson_px": 0.44955922701632
+        },
+        {
+          "pair": [
+            "04.png",
+            "07.png"
+          ],
+          "count": 198,
+          "ratio_test_matches": 271,
+          "homography_inlier_fraction": 0.33579335793357934,
+          "median_sampson_px": 0.4092626622714719
+        },
+        {
+          "pair": [
+            "05.png",
+            "06.png"
+          ],
+          "count": 189,
+          "ratio_test_matches": 275,
+          "homography_inlier_fraction": 0.32727272727272727,
+          "median_sampson_px": 1.0303236478844744
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 0.592284348750134
+        },
+        {
+          "pair": [
+            "06.png",
+            "07.png"
+          ],
+          "count": 174,
+          "ratio_test_matches": 261,
+          "homography_inlier_fraction": 0.3103448275862069,
+          "median_sampson_px": 1.077600288484582
+        }
+      ],
+      "median_of_pair_medians_px": 0.426552035039022
+    }
+  },
+  {
+    "scene": "scene_c",
+    "run_id": "20261128T074727Z_906af428337f",
+    "status": "succeeded",
+    "error": null,
+    "config": {
+      "schema_version": 1,
+      "preprocess": {
+        "long_edge": 512,
+        "square_ok": false
+      },
+      "pairing": {
+        "strategy": "complete"
+      },
+      "backend": {
+        "name": "mast3r_sparse_ga",
+        "weights_manifest": "/workspace/assets/weights.json",
+        "shared_intrinsics": false,
+        "subsample": 8,
+        "coarse_iterations": 100,
+        "refine_iterations": 100,
+        "coarse_lr": 0.07,
+        "refine_lr": 0.01,
+        "matching_conf_thr": 0.0
+      },
+      "runtime": {
+        "device": "cuda",
+        "precision": "fp32"
+      },
+      "scene": {
+        "id": "scene_c",
+        "manifest": "/workspace/data/scene_c/manifest.json"
+      },
+      "output": {
+        "root": "/workspace/outputs"
+      }
+    },
+    "points": 55580,
+    "cameras": 3,
+    "seconds": 37.085313,
+    "reconstruct_seconds": 8.691307491157204,
+    "peak_gib": 3.254713535308838,
+    "edges": 3,
+    "per_image": [
+      18428,
+      18731,
+      18421
+    ],
+    "losses": [
+      0.0208735354244709,
+      1.2770334482192993
+    ],
+    "quality": {
+      "run_id": "20261128T074727Z_906af428337f",
+      "opencv_version": "5.1.0",
+      "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+      "pairwise": [
+        {
+          "pair": [
+            "03.png",
+            "05.png"
+          ],
+          "count": 188,
+          "ratio_test_matches": 277,
+          "homography_inlier_fraction": 0.41155234657039713,
+          "median_sampson_px": 0.5107419022706836
+        },
+        {
+          "pair": [
+            "03.png",
+            "07.png"
+          ],
+          "count": 176,
+          "ratio_test_matches": 258,
+          "homography_inlier_fraction": 0.31007751937984496,
+          "median_sampson_px": 1.0251751762393007
+        },
+        {
+          "pair": [
+            "05.png",
+            "07.png"
+          ],
+          "count": 185,
+          "ratio_test_matches": 290,
+          "homography_inlier_fraction": 0.3758620689655172,
+          "median_sampson_px": 0.5410515089434449
+        }
+      ],
+      "median_of_pair_medians_px": 0.5410515089434449
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "official_runs": [
+    {
+      "run_id": "20261128T073517Z_b17bb252282a",
+      "hashed_evidence_files_verified": 15,
+      "points": 14734,
+      "cameras": 2
+    },
+    {
+      "run_id": "20261128T074535Z_acf3ac97814b",
+      "hashed_evidence_files_verified": 15,
+      "points": 14734,
+      "cameras": 2
+    },
+    {
+      "run_id": "20261128T073553Z_5041f7e12b4b",
+      "hashed_evidence_files_verified": 15,
+      "points": 354140,
+      "cameras": 7
+    },
+    {
+      "run_id": "20261128T073653Z_e1e4d76cba11",
+      "hashed_evidence_files_verified": 15,
+      "points": 1221896,
+      "cameras": 7
+    },
+    {
+      "run_id": "20261128T073851Z_209d0d781ce5",
+      "hashed_evidence_files_verified": 15,
+      "points": 117830,
+      "cameras": 7
+    },
+    {
+      "run_id": "20261128T073940Z_82acb9416334",
+      "hashed_evidence_files_verified": 15,
+      "points": 354140,
+      "cameras": 7
+    },
+    {
+      "run_id": "20261128T074046Z_4bd1da00f047",
+      "hashed_evidence_files_verified": 15,
+      "points": 405464,
+      "cameras": 7
+    },
+    {
+      "run_id": "20261128T074611Z_fbc42d0078df",
+      "hashed_evidence_files_verified": 15,
+      "points": 405464,
+      "cameras": 7
+    },
+    {
+      "run_id": "20261128T074727Z_906af428337f",
+      "hashed_evidence_files_verified": 15,
+      "points": 55580,
+      "cameras": 3
+    }
+  ],
+  "all_input_hashes_valid": true
+}

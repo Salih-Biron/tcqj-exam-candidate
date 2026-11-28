@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "run_id": "20261128T073653Z_e1e4d76cba11",
+  "scene_id": "scene_b",
+  "mode": "reconstruction",
+  "status": "succeeded",
+  "created_at_utc": "2026-11-28T07:36:53.526302+00:00",
+  "started_at_utc": "2026-11-28T07:36:53.532088+00:00",
+  "ended_at_utc": "2026-11-28T07:38:48.580999+00:00",
+  "provenance": {
+    "config_semantic_hash": "323aa4ec5efe4691628110e359955470f6cddcdfc69eaf14d2bad00a17803a34",
+    "dry_run": false,
+    "normal_entry_bound": true,
+    "verification": {
+      "real_gpu_pipeline_verified": false,
+      "M2_complete": false,
+      "geometry_quality_accepted": false
+    },
+    "implementation_sources": {
+      "src/reconlab/__init__.py": "2cd385ba8f98f3ceae9482909bb9772f2977fc856030efa6ac482deb35f064a1",
+      "src/reconlab/backends/__init__.py": "e3b6687f20f041c4588be7909eaf78b77f160093cc1fe4babe49fb24b6547515",
+      "src/reconlab/backends/mast3r.py": "c6ab182a9dce9d6ed0478fcfe37e5164c59381c12ea8365569032eeef5f7eebe",
+      "src/reconlab/backends/probe.py": "ac7cde42166f3937d57b8aee5648cc5ae9aa5229441f9b7bb72251160e5ef0bd",
+      "src/reconlab/backends/sparse_io.py": "27e28dccb250b2aa5ed3517e4d30e34895a62ada25ce5aa4715d38909146e716",
+      "src/reconlab/backends/sparse_pixels.py": "ccc5c257abafa0ebfd7356bb1aa5919d6ecb33551524efdb45a3fb2aa2faf575",
+      "src/reconlab/config.py": "e4e4f4543e743ac13f9928c543abd4eb35710f2dc2b6d352800546619f42299b",
+      "src/reconlab/entry.py": "4a4ef680e08345a91d4e6ab0dbf764fb45e375b79c1b94aa416242baa5d1d5b3",
+      "src/reconlab/exporter.py": "32bd6ccb0ecb2075f75c9ff66b7f00a1e39d9292192ab7bc8878ab4d6307e600",
+      "src/reconlab/image_loader.py": "d0be4e074631017e061a61554375382c8fd4ae7675000ee70ef45c7a9aaa138c",
+      "src/reconlab/pairing.py": "0b4d526e830b817788df8e39e8d3c382164a399fd8f1ccf8b7fe03ef7b142f4c",
+      "src/reconlab/pipeline.py": "b23c2742b61ac7d9241d0a428ac95099847de756bab37fd086ce9da264ad71bd",
+      "src/reconlab/reconstruction_pipeline.py": "ec9aaec053a91300e0c6b2f22b6a636bc3fad50eb2a6576e11f78d8826f265a2",
+      "src/reconlab/results.py": "9affc2fcd4ea47c5b2b8b4ce9dcae0e84f3c1840e81915ca604a2cab3afed5c5",
+      "scripts/run_reconstruction.py": "fa38546778c363ec939364ad89b3a2113863e0ea5ee0a0bb61750ecea7558f36"
+    },
+    "environment": {
+      "python": "3.11.1 (main, Feb  6 2026, 08:59:00) [GCC 13.3.0]",
+      "executable": "/tmp/tcqj-stable311/bin/python",
+      "platform": "Linux-6.6.117-45.14.1.tl4.x86_64-x86_64-with-glibc2.39",
+      "loaded_reconlab_files": {
+        "reconlab": "/workspace/src/reconlab/__init__.py",
+        "reconlab.config": "/workspace/src/reconlab/config.py",
+        "reconlab.pairing": "/workspace/src/reconlab/pairing.py",
+        "reconlab.entry": "/workspace/src/reconlab/entry.py",
+        "reconlab.reconstruction_pipeline": "/workspace/src/reconlab/reconstruction_pipeline.py",
+        "reconlab.pipeline": "/workspace/src/reconlab/pipeline.py"
+      }
+    },
+    "git": {
+      "status": "available",
+      "head": "2ec74ddead7af3bfda73c61d6cdabb3ffc808f88",
+      "branch": "work/t4-experiments",
+      "working_tree_status": "M assets/weights.json\n M requirements.txt\n?? PREDICTIONS.md\n?? evidence/\n?? outputs/scene_a/20261128T060013Z_ac5d4539dae2/\n?? outputs/scene_a/20261128T065235Z_439df143c440/\n?? outputs/scene_a/20261128T065245Z_83073c6cf617/\n?? outputs/scene_a/20261128T065754Z_7b6bdae2be6e/\n?? outputs/scene_a/20261128T070010Z_7c4fb6faacf7/\n?? outputs/scene_a/20261128T072525Z_caf9f2e9035b/\n?? outputs/scene_a/20261128T073517Z_b17bb252282a/\n?? outputs/scene_b/\n?? scripts/evaluate_cameras.py"
+    },
+    "preflight": {
+      "schema_version": 1,
+      "check": "configured_reconstruction_preflight",
+      "run_id": "20261128T073653Z_e1e4d76cba11",
+      "scene_id": "scene_b",
+      "config_semantic_hash": "323aa4ec5efe4691628110e359955470f6cddcdfc69eaf14d2bad00a17803a34",
+      "sources": [
+        {
+          "project": "MASt3R",
+          "commit": "f5209afc300cec36239a7ac992263f36847bbba0",
+          "directory": "vendor/mast3r",
+          "local_patches": [
+            {
+              "patch_id": "sparse_ga_combined_v1",
+              "file": "vendor/mast3r/mast3r/cloud_opt/sparse_ga.py",
+              "base_sha256": "d811614a10fe7920fb41285c3b8b9162b38a5e1ea68823f76383a2f209d3a49f",
+              "patched_sha256": "195cc7510b65871f40ea51cb36df40313187fa3ac47c412576c755c44573ad74",
+              "patch_file": "vendor/patches/sparse_ga_combined_v1.patch",
+              "patch_sha256": "2936f21e1897b64e069ffc51b35d6fb7e4891f2abbc105ad19bcde9af0966828",
+              "changes": [
+                "post_update_complete_geometry_and_terminal_loss_snapshot",
+                "focal_log_uses_selected_return",
+                "detached_scalar_loss_logging_after_backward",
+                "Adam_parameter_identity_first_occurrence"
+              ]
+            }
+          ]
+        },
+        {
+          "project": "DUSt3R",
+          "commit": "3cc8c88c413bb9e34c41db0e0eef99c2ee010b12",
+          "directory": "vendor/mast3r/dust3r"
+        },
+        {
+          "project": "CroCo",
+          "commit": "d7de0705845239092414480bd829228723bf20de",
+          "directory": "vendor/mast3r/dust3r/croco"
+        }
+      ],
+      "manifest_sha256": "bf6f1b74580ff4746468b82ba5c3d3fb0625a467d032994532283549424b321a",
+      "weight_sha256": "e28f91b488554653e2b46ddae9c78c1143e0bcb2e27d3e26cdb0b717f1568eb2",
+      "weight_resource": "checkpoints/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth",
+      "license_notice": "vendor/mast3r/CHECKPOINTS_NOTICE",
+      "input_provenance": "handheld_capture_7_views",
+      "inputs": [
+        {
+          "file": "01.png",
+          "sha256": "663aa849124e29811b442b21f9db3f248ee604b13a7861ef4ff192b5eff9581a"
+        },
+        {
+          "file": "02.png",
+          "sha256": "24b75da0446964771ec5a55d3dfd4a5394adad41e303153e0d96d2281d4da911"
+        },
+        {
+          "file": "03.png",
+          "sha256": "387537a8f8998be745a54217aef2430b4dd22da2c09e888f451aa06f1b1c3f96"
+        },
+        {
+          "file": "04.png",
+          "sha256": "46d118cea07d7d7c68713a90bbf3d92a642f516807d127c7f926f6926c5b5d15"
+        },
+        {
+          "file": "05.png",
+          "sha256": "397e12afcd9fdd7983862cf017da6ae818df1b822f33061a42f79f15410a360c"
+        },
+        {
+          "file": "06.png",
+          "sha256": "26a5d4ea05addbfc3655945cd6ff8b2061ada4f99a4212cf9e3aedd2891a285f"
+        },
+        {
+          "file": "07.png",
+          "sha256": "0801efa4d3667ff660635e4db801d9e1c73850c8b156136f54d28f4ac6299fb2"
+        }
+      ],
+      "image_count": 7,
+      "expected_directed_pair_count": 42,
+      "expected_pair_graph_hash": "c13a3689d58e3cab53a450a2ca071c02e6f3fa8aa1bb0514454d30f18adb0362",
+      "image_size": 512,
+      "square_ok": false,
+      "settings": {
+        "subsample": 4,
+        "device": "cuda",
+        "lr1": 0.07,
+        "niter1": 100,
+        "lr2": 0.01,
+        "niter2": 100,
+        "matching_conf_thr": 0.0,
+        "shared_intrinsics": false
+      }
+    },
+    "processed_pixel_hash": "89e0f19b859ce3e9f8ebc98da7284b21e13943c53ccce1a0d181cdca30c2d815",
+    "pair_graph_hash": "c13a3689d58e3cab53a450a2ca071c02e6f3fa8aa1bb0514454d30f18adb0362",
+    "preprocessing_source": {
+      "file": "vendor/mast3r/dust3r/dust3r/utils/image.py",
+      "sha256": "804432f45453ab8da4539b244b9dd91e666b7c536714ff4eda378738f4b6c958"
+    },
+    "backend_fingerprint_hash": "55d7c6f2402904933cbabf1b230b0ba81e026203238d5d651eaf4393918a50ac",
+    "evidence_files": {
+      "artifacts/artifacts.json": {
+        "sha256": "0820ab1db3d1d6280fe5c6c5d55e60976d3f409f61d5de3b71809deb06e3669f",
+        "bytes": 4403
+      },
+      "artifacts/cameras.json": {
+        "sha256": "6fcae3b788e6bc8e1dcf051d2082bb7b6924c2c1e17834e959ad61387612f5cc",
+        "bytes": 11351
+      },
+      "artifacts/point_sources.npz": {
+        "sha256": "320aa5d82e575499790aa0d86d8870cdd92d82c9340e67c72fe1e53cfe5fa56e",
+        "bytes": 4590898
+      },
+      "artifacts/scene.ply": {
+        "sha256": "c547f6e1f3895c6a68720b1faa98d74723286773d427abf7bdbab10da2ba15eb",
+        "bytes": 32991408
+      },
+      "backend_events.jsonl": {
+        "sha256": "97c4074ec28e0f1ee81a07b75c70675f79b880b0d9cdc1ecbbb9e72959f3ffaa",
+        "bytes": 1876
+      },
+      "backend_fingerprint.json": {
+        "sha256": "b9b9852c1f2e3849c715ac18f6e3df90c0696cbf878f7594f91d41d5188edde3",
+        "bytes": 1427
+      },
+      "backend_result.json": {
+        "sha256": "84c06a3b5df79eb1ea98f157801bab7cf522b8e47d11cfb14135ed8e658cf761",
+        "bytes": 6622
+      },
+      "config_sources.json": {
+        "sha256": "18e8d62bcd6fdfe40d4901d1a529d516ebd6db32e4a1f30413aff5f1bf3b61ca",
+        "bytes": 3019
+      },
+      "image_preprocessing.json": {
+        "sha256": "9205809ced4d224251592a7da58491e330bdc2739df80ad153c109e4e906bddd",
+        "bytes": 9197
+      },
+      "pair_graph.json": {
+        "sha256": "657084bb251c8c283c3c2dda47c63de9c95aaacf4c83afa88b6996c5f9b4f8a2",
+        "bytes": 12637
+      },
+      "preflight.json": {
+        "sha256": "5f29b54ef03a344cc2db1785d1a9706e6d4acb49b53d2b8a6c3d85ce1972a47f",
+        "bytes": 3093
+      },
+      "reconstruction.json": {
+        "sha256": "f77ffa8c797fe0b72a648c946f554d18a73682808948ce682df4c19d3b6bd613",
+        "bytes": 13190
+      },
+      "reconstruction_optimizer.log": {
+        "sha256": "76b3be46b6f331e7a6c9504534a1484f1222021140fe9cda68b3ee77f54bdae7",
+        "bytes": 244
+      },
+      "resolved_config.yaml": {
+        "sha256": "bf33e598af5b19a1dc21f1b051dacbaa2771efc03496da771a2807d57d0507d3",
+        "bytes": 482
+      },
+      "standard_result.json": {
+        "sha256": "a4ba7365e5afac143a0eda5ce665b10c7f9516618ce160b95a9924ebcfe6141a",
+        "bytes": 2930
+      }
+    }
+  },
+  "phases": [
+    {
+      "name": "configuration",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:36:53.535964+00:00",
+      "ended_at_utc": "2026-11-28T07:36:53.567331+00:00",
+      "error": null
+    },
+    {
+      "name": "asset_validation",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:36:53.571418+00:00",
+      "ended_at_utc": "2026-11-28T07:37:01.462511+00:00",
+      "error": null
+    },
+    {
+      "name": "image_loading",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:37:01.465598+00:00",
+      "ended_at_utc": "2026-11-28T07:37:04.063962+00:00",
+      "error": null
+    },
+    {
+      "name": "pairing",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:37:04.067434+00:00",
+      "ended_at_utc": "2026-11-28T07:37:04.097514+00:00",
+      "error": null
+    },
+    {
+      "name": "backend_prepare",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:37:04.100604+00:00",
+      "ended_at_utc": "2026-11-28T07:37:24.807872+00:00",
+      "error": null
+    },
+    {
+      "name": "backend_reconstruct",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:37:24.811084+00:00",
+      "ended_at_utc": "2026-11-28T07:38:45.591238+00:00",
+      "error": null
+    },
+    {
+      "name": "backend_close",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:38:45.596478+00:00",
+      "ended_at_utc": "2026-11-28T07:38:45.688523+00:00",
+      "error": null
+    },
+    {
+      "name": "normalize",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:38:45.691410+00:00",
+      "ended_at_utc": "2026-11-28T07:38:46.120943+00:00",
+      "error": null
+    },
+    {
+      "name": "export",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:38:46.132159+00:00",
+      "ended_at_utc": "2026-11-28T07:38:48.459721+00:00",
+      "error": null
+    },
+    {
+      "name": "report",
+      "status": "succeeded",
+      "started_at_utc": "2026-11-28T07:38:48.463351+00:00",
+      "ended_at_utc": "2026-11-28T07:38:48.577543+00:00",
+      "error": null
+    }
+  ],
+  "resources": [
+    {
+      "name": "backend",
+      "status": "closed",
+      "registered_at_utc": "2026-11-28T07:37:04.103746+00:00",
+      "close_started_at_utc": "2026-11-28T07:38:45.599696+00:00",
+      "closed_at_utc": "2026-11-28T07:38:45.685314+00:00",
+      "error": null
+    }
+  ],
+  "cleanup_errors": [],
+  "persistence_errors": [],
+  "error": null,
+  "artifacts": {
+    "schema_version": 1,
+    "kind": "artifact_index",
+    "artifacts": {
+      "scene.ply": {
+        "path": "artifacts/scene.ply",
+        "sha256": "c547f6e1f3895c6a68720b1faa98d74723286773d427abf7bdbab10da2ba15eb",
+        "bytes": 32991408
+      },
+      "cameras.json": {
+        "path": "artifacts/cameras.json",
+        "sha256": "6fcae3b788e6bc8e1dcf051d2082bb7b6924c2c1e17834e959ad61387612f5cc",
+        "bytes": 11351
+      },
+      "point_sources.npz": {
+        "path": "artifacts/point_sources.npz",
+        "sha256": "320aa5d82e575499790aa0d86d8870cdd92d82c9340e67c72fe1e53cfe5fa56e",
+        "bytes": 4590898
+      }
+    },
+    "index_file": "artifacts/artifacts.json",
+    "point_count": 1221896,
+    "camera_count": 7,
+    "ply_coordinate_dtype": "float64",
+    "rgb_encoding": "uint8; round-to-nearest-even from normalized RGB; maximum error 0.5/255",
+    "result": {
+      "schema_version": 1,
+      "result_kind": "reconstruction_result",
+      "image_ids": [
+        "01.png",
+        "02.png",
+        "03.png",
+        "04.png",
+        "05.png",
+        "06.png",
+        "07.png"
+      ],
+      "point_count": 1221896,
+      "camera_count": 7,
+      "reference_image_id": "01.png",
+      "scale_status": "unverified",
+      "coordinate_convention": {
+        "handedness": "right",
+        "camera_axes": {
+          "x": "right",
+          "y": "down",
+          "z": "forward"
+        },
+        "vectors": "column",
+        "pose": "camera_to_standard_world",
+        "world_reference": "first_registered_camera_in_manifest_order",
+        "intrinsics_pixels": "processed_image",
+        "dimensions": "H,W",
+        "pixels": "x,y"
+      },
+      "T_standard_world_from_upstream_world": [
+        [
+          0.4530428961934293,
+          -0.399452891694744,
+          0.7969875237055051,
+          -0.22381147886950759
+        ],
+        [
+          0.8913341940304784,
+          0.21960143607655502,
+          -0.3966086612887425,
+          -0.15482700210254147
+        ],
+        [
+          -0.0165931120573443,
+          0.8900631674099709,
+          0.45553491212631675,
+          1.6454573859648556
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "processed_hw": [
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ],
+        [
+          384,
+          512
+        ]
+      ],
+      "source_observation_index_meaning": "zero-based row in each original sparse view; not a pixel coordinate",
+      "availability": {
+        "source_pixels_xy": {
+          "status": "available"
+        },
+        "point_confidence": {
+          "status": "unavailable",
+          "reason": "No validated per-observation reconstruction confidence was supplied"
+        }
+      },
+      "filtering": {
+        "input_count": 1221896,
+        "retained_count": 1221896,
+        "removed_nonfinite": 0,
+        "removed_confidence": 0,
+        "retained_fraction": 1.0,
+        "per_view": [
+          {
+            "image_id": "01.png",
+            "input_count": 182986,
+            "retained_count": 182986
+          },
+          {
+            "image_id": "02.png",
+            "input_count": 184396,
+            "retained_count": 184396
+          },
+          {
+            "image_id": "03.png",
+            "input_count": 168557,
+            "retained_count": 168557
+          },
+          {
+            "image_id": "04.png",
+            "input_count": 175890,
+            "retained_count": 175890
+          },
+          {
+            "image_id": "05.png",
+            "input_count": 162503,
+            "retained_count": 162503
+          },
+          {
+            "image_id": "06.png",
+            "input_count": 183615,
+            "retained_count": 183615
+          },
+          {
+            "image_id": "07.png",
+            "input_count": 163949,
+            "retained_count": 163949
+          }
+        ],
+        "confidence_field": null,
+        "confidence_threshold": null,
+        "confidence_strategy": "disabled",
+        "threshold_comparison": ">=",
+        "same_mask_for_all_observation_fields": true
+      },
+      "geometry_quality_accepted": false
+    },
+    "readback_checks": {
+      "point_count_and_coordinates": true,
+      "rgb_row_correspondence": true,
+      "coordinate_range": true,
+      "camera_ids_matrices_and_conventions": true,
+      "source_rows_masks_and_optional_fields": true
+    },
+    "publication": "atomic rename of verified new artifact directory",
+    "geometry_quality_accepted": false,
+    "index_sha256": "0820ab1db3d1d6280fe5c6c5d55e60976d3f409f61d5de3b71809deb06e3669f"
+  },
+  "geometry_quality_accepted": false
+}

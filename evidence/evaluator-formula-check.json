@@ -1,0 +1,14 @@
+{
+  "synthetic_only": true,
+  "scope": "Sampson formula function from evaluator; not an OpenCV feature extraction integration test",
+  "exact_projection_max_px": 0.0,
+  "vertical_perturbation_px": 2,
+  "expected_sampson_px": 1.414213562373095,
+  "measured_sampson_px": [
+    1.4142135623731067,
+    1.4142135623730925,
+    1.4142135623730783,
+    1.4142135623730783
+  ],
+  "passed": true
+}

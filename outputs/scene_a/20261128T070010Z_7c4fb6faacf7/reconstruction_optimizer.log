@@ -1,0 +1,1 @@
+FAILED_MATMUL torch.Size([8, 24]) torch.Size([24, 196608]) (24, 1) (196608, 1) torch.float32 torch.float32 cuda:0 cuda:0 (11830820864, 15636037632)

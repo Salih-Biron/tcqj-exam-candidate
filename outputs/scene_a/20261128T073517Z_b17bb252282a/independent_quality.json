@@ -1,0 +1,18 @@
+{
+  "run_id": "20261128T073517Z_b17bb252282a",
+  "opencv_version": "5.1.0",
+  "scope": "Independent SIFT ratio-0.72 matches, F-RANSAC 1px inliers; exported-camera epipolar consistency, not ground-truth 3D accuracy. Homography dominance can indicate planar/pure-rotation/low-parallax degeneracy.",
+  "pairwise": [
+    {
+      "pair": [
+        "01.png",
+        "02.png"
+      ],
+      "count": 74,
+      "ratio_test_matches": 99,
+      "homography_inlier_fraction": 0.5454545454545454,
+      "median_sampson_px": 0.08022508756816352
+    }
+  ],
+  "median_of_pair_medians_px": 0.08022508756816352
+}

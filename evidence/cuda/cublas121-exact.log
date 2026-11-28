@@ -1,0 +1,7 @@
+INPUT saved torch.Size([8, 24]) torch.Size([24, 196608]) (24, 1) (196608, 1)
+PASS saved torch.Size([8, 196608])
+INPUT random torch.Size([8, 24]) torch.Size([24, 196608]) (24, 1) (196608, 1)
+PASS random torch.Size([8, 196608])
+INPUT transpose torch.Size([8, 24]) torch.Size([24, 196608]) (24, 1) (1, 24)
+PASS transpose torch.Size([8, 196608])
+

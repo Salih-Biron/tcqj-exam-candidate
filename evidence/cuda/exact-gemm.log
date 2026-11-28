@@ -1,0 +1,19 @@
+INPUT saved torch.Size([8, 24]) torch.Size([24, 196608]) (24, 1) (196608, 1)
+Traceback (most recent call last):
+  File "/tmp/tcqj-exact-gemm.py", line 9, in <module>
+    z=x @ y
+      ~~^~~
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+INPUT random torch.Size([8, 24]) torch.Size([24, 196608]) (24, 1) (196608, 1)
+Traceback (most recent call last):
+  File "/tmp/tcqj-exact-gemm.py", line 9, in <module>
+    z=x @ y
+      ~~^~~
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+INPUT transpose torch.Size([8, 24]) torch.Size([24, 196608]) (24, 1) (1, 24)
+Traceback (most recent call last):
+  File "/tmp/tcqj-exact-gemm.py", line 9, in <module>
+    z=x @ y
+      ~~^~~
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`
+

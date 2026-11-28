@@ -1,0 +1,4 @@
+# Preserve recorded evidence bytes so exported SHA256 checks survive a Windows checkout.
+/outputs/** -text -whitespace
+/evidence/** -text -whitespace
+/evidence/*.py text eol=lf whitespace=blank-at-eol,blank-at-eof,space-before-tab

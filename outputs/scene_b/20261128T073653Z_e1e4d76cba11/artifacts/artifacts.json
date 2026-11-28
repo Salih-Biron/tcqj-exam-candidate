@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "kind": "artifact_index",
+  "artifacts": {
+    "scene.ply": {
+      "path": "artifacts/scene.ply",
+      "sha256": "c547f6e1f3895c6a68720b1faa98d74723286773d427abf7bdbab10da2ba15eb",
+      "bytes": 32991408
+    },
+    "cameras.json": {
+      "path": "artifacts/cameras.json",
+      "sha256": "6fcae3b788e6bc8e1dcf051d2082bb7b6924c2c1e17834e959ad61387612f5cc",
+      "bytes": 11351
+    },
+    "point_sources.npz": {
+      "path": "artifacts/point_sources.npz",
+      "sha256": "320aa5d82e575499790aa0d86d8870cdd92d82c9340e67c72fe1e53cfe5fa56e",
+      "bytes": 4590898
+    }
+  },
+  "index_file": "artifacts/artifacts.json",
+  "point_count": 1221896,
+  "camera_count": 7,
+  "ply_coordinate_dtype": "float64",
+  "rgb_encoding": "uint8; round-to-nearest-even from normalized RGB; maximum error 0.5/255",
+  "result": {
+    "schema_version": 1,
+    "result_kind": "reconstruction_result",
+    "image_ids": [
+      "01.png",
+      "02.png",
+      "03.png",
+      "04.png",
+      "05.png",
+      "06.png",
+      "07.png"
+    ],
+    "point_count": 1221896,
+    "camera_count": 7,
+    "reference_image_id": "01.png",
+    "scale_status": "unverified",
+    "coordinate_convention": {
+      "handedness": "right",
+      "camera_axes": {
+        "x": "right",
+        "y": "down",
+        "z": "forward"
+      },
+      "vectors": "column",
+      "pose": "camera_to_standard_world",
+      "world_reference": "first_registered_camera_in_manifest_order",
+      "intrinsics_pixels": "processed_image",
+      "dimensions": "H,W",
+      "pixels": "x,y"
+    },
+    "T_standard_world_from_upstream_world": [
+      [
+        0.4530428961934293,
+        -0.399452891694744,
+        0.7969875237055051,
+        -0.22381147886950759
+      ],
+      [
+        0.8913341940304784,
+        0.21960143607655502,
+        -0.3966086612887425,
+        -0.15482700210254147
+      ],
+      [
+        -0.0165931120573443,
+        0.8900631674099709,
+        0.45553491212631675,
+        1.6454573859648556
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "processed_hw": [
+      [
+        384,
+        512
+      ],
+      [
+        384,
+        512
+      ],
+      [
+        384,
+        512
+      ],
+      [
+        384,
+        512
+      ],
+      [
+        384,
+        512
+      ],
+      [
+        384,
+        512
+      ],
+      [
+        384,
+        512
+      ]
+    ],
+    "source_observation_index_meaning": "zero-based row in each original sparse view; not a pixel coordinate",
+    "availability": {
+      "source_pixels_xy": {
+        "status": "available"
+      },
+      "point_confidence": {
+        "status": "unavailable",
+        "reason": "No validated per-observation reconstruction confidence was supplied"
+      }
+    },
+    "filtering": {
+      "input_count": 1221896,
+      "retained_count": 1221896,
+      "removed_nonfinite": 0,
+      "removed_confidence": 0,
+      "retained_fraction": 1.0,
+      "per_view": [
+        {
+          "image_id": "01.png",
+          "input_count": 182986,
+          "retained_count": 182986
+        },
+        {
+          "image_id": "02.png",
+          "input_count": 184396,
+          "retained_count": 184396
+        },
+        {
+          "image_id": "03.png",
+          "input_count": 168557,
+          "retained_count": 168557
+        },
+        {
+          "image_id": "04.png",
+          "input_count": 175890,
+          "retained_count": 175890
+        },
+        {
+          "image_id": "05.png",
+          "input_count": 162503,
+          "retained_count": 162503
+        },
+        {
+          "image_id": "06.png",
+          "input_count": 183615,
+          "retained_count": 183615
+        },
+        {
+          "image_id": "07.png",
+          "input_count": 163949,
+          "retained_count": 163949
+        }
+      ],
+      "confidence_field": null,
+      "confidence_threshold": null,
+      "confidence_strategy": "disabled",
+      "threshold_comparison": ">=",
+      "same_mask_for_all_observation_fields": true
+    },
+    "geometry_quality_accepted": false
+  },
+  "readback_checks": {
+    "point_count_and_coordinates": true,
+    "rgb_row_correspondence": true,
+    "coordinate_range": true,
+    "camera_ids_matrices_and_conventions": true,
+    "source_rows_masks_and_optional_fields": true
+  },
+  "publication": "atomic rename of verified new artifact directory",
+  "geometry_quality_accepted": false
+}

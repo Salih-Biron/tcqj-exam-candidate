@@ -7,3 +7,8 @@ __pycache__/
 .venv/
 venv/
 *.pth
+
+# 本地环境与临时文件
+.venv-reconlab/
+work/
+*.log

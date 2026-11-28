@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "run_id": "20261128T025137Z_b9dc4bcdf235",
+  "status": "failed",
+  "error": {
+    "phase": "backend_prepare",
+    "type": "ModuleNotFoundError",
+    "message": "No module named 'roma'"
+  },
+  "geometry_quality_accepted": false
+}

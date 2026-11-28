@@ -11,8 +11,8 @@
 git clone --branch work/t4-preparation /path/to/tcqj-delivery.bundle tcqj-exam-candidate
 cd tcqj-exam-candidate
 git switch -c submission/<你的名字>
-python3 -m venv .venv
-. .venv/bin/activate
+python3 -m venv /tmp/tcqj-repro311
+. /tmp/tcqj-repro311/bin/activate
 python -m pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
 python -m pip install -r requirements-lock.txt --extra-index-url https://download.pytorch.org/whl/cu121
 python -m pip check
@@ -29,6 +29,8 @@ python scripts/run_reconstruction.py --config configs/scenes/scene_a.yaml
 ```
 
 每次运行打印新目录。把新生成目录用作后续评估输入，不能把本报告历史run ID用于新运行。
+
+仓库上游还跟踪了一份历史 `.venv`，其 `pyvenv.cfg` 指向旧实例路径；不要激活它。上述命令另建 `/tmp/tcqj-repro311`。若该路径已有其他实验环境，请换一个新的空路径，保持依赖隔离。
 
 复现B的原始状态及OFAT对照（最终提交中的B配置已修复，所以明确覆盖回原值）：
 

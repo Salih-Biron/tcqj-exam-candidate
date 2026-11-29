@@ -1,0 +1,32 @@
+Clean local clone HEAD: abfa4357fa453a0ba7572aa712683eccd026eef1
+Fresh venv Python: Python 3.11.1
+pip check: No broken requirements found.
+Checkpoint SHA-256: checkpoints/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth: OK
+scene_a dry-run: 20261129T001957Z_75aeb007031b | succeeded
+
+scene_a: 20261129T002008Z_c50aa1444473 | status=succeeded
+  GPU: Tesla T4 | model=['cuda:0'] | torch=2.6.0+cu124
+  subsample=8 | matching_conf_thr=0.0
+  points=14734 | cameras=2 | logical_edges=1
+  elapsed=34.060 s | peak_allocated=3.167 GiB
+  fresh PLY SHA-256:     95b514f1639f589acd664e1e9d85a01005f583be7265a8ba6953d40cc517296d
+  submitted 20261127T104543Z_82eb961b5e7a: 95b514f1639f589acd664e1e9d85a01005f583be7265a8ba6953d40cc517296d
+  PLY bytes identical: True | both artifact indexes verified
+
+scene_b: 20261129T002126Z_f716e36cd8d4 | status=succeeded
+  GPU: Tesla T4 | model=['cuda:0'] | torch=2.6.0+cu124
+  subsample=4 | matching_conf_thr=5.0
+  points=354140 | cameras=7 | logical_edges=6
+  elapsed=58.650 s | peak_allocated=3.261 GiB
+  fresh PLY SHA-256:     9ee88fec29378c86e09d089847d3ae31804a25172d853c80621830f742fd0756
+  submitted 20261127T104437Z_50bc6378e47c: 9ee88fec29378c86e09d089847d3ae31804a25172d853c80621830f742fd0756
+  PLY bytes identical: True | both artifact indexes verified
+
+scene_c: 20261129T002227Z_7618b80fe01f | status=succeeded
+  GPU: Tesla T4 | model=['cuda:0'] | torch=2.6.0+cu124
+  subsample=4 | matching_conf_thr=5.0
+  points=155106 | cameras=3 | logical_edges=3
+  elapsed=44.778 s | peak_allocated=3.255 GiB
+  fresh PLY SHA-256:     f33d38838020b01c7a37b99445a48168fd0d32e0bce0a1e905ea1076b3805268
+  submitted 20261127T104634Z_879b41ff1b91: f33d38838020b01c7a37b99445a48168fd0d32e0bce0a1e905ea1076b3805268
+  PLY bytes identical: True | both artifact indexes verified

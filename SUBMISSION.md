@@ -6,8 +6,21 @@
 |---|---|
 | 环境修复 | 原组合的 CUDA 点积可独立触发 SIGFPE，cu124 复测通过。见 [原始出错记录](docs/validation/cuda_sigfpe_original.txt) 与 [新旧环境对照](docs/validation/cuda_dot_recheck.txt)。 |
 | scene_a 回归 | A3 [20261127T104543Z_82eb961b5e7a](outputs/scene_a/20261127T104543Z_82eb961b5e7a/run_manifest.json) 的 14,734 个点和 2 台相机，PLY 与基线逐字节一致。见 [BASELINE.md](BASELINE.md)。 |
-| scene_b 取舍 | 共有 7 台相机和 354,140 个点。0.0 → 5.0 让 12 个有向项均切到回归，整体一致性指标下降约 19.7%，同时三对视图变差。见 [逐对结果](EXPERIMENTS.md) 与 [诊断](DIAGNOSIS.md)。 |
+| scene_b 取舍 | X5b [20261127T104437Z_50bc6378e47c](outputs/scene_b/20261127T104437Z_50bc6378e47c/run_manifest.json) 导出 7 台相机和 354,140 个点。0.0 → 5.0 让 12 个有向项均切到回归，整体一致性指标下降约 19.7%，同时三对视图变差。见 [逐对结果](EXPERIMENTS.md) 与 [诊断](DIAGNOSIS.md)。 |
 | scene_c 迁移 | C2 [20261127T104634Z_879b41ff1b91](outputs/scene_c/20261127T104634Z_879b41ff1b91/run_manifest.json) 导出 3 条无向配对边、3 台相机、155,106 个观测点。见 [最终 PLY](outputs/scene_c/20261127T104634Z_879b41ff1b91/artifacts/scene.ply)。 |
+
+## 快速核验已提交的产物
+
+在检出的考核分支根目录运行下列命令。Python 3.11 会对照每个运行的产物索引检查点云、相机参数和点来源文件的字节数与 SHA-256，读盘校验无需安装模型或 GPU 依赖。
+
+~~~bash
+python scripts/verify_artifacts.py \
+  outputs/scene_a/20261127T104543Z_82eb961b5e7a \
+  outputs/scene_b/20261127T104437Z_50bc6378e47c \
+  outputs/scene_c/20261127T104634Z_879b41ff1b91
+~~~
+
+运行输出与输入清单按仓库中的原始字节检出，避免跨平台换行转换改变文件校验值。
 
 ## 从干净环境复现
 
@@ -20,8 +33,9 @@ cd tcqj-exam-candidate
 git switch --track origin/submission/chongbiaoying
 
 python3 -c 'import sys; assert sys.version_info[:2] == (3, 11), sys.version'
-python3 -m venv "$HOME/.venvs/tcqj-exam"
-source "$HOME/.venvs/tcqj-exam/bin/activate"
+venv_dir=$(mktemp -d "${TMPDIR:-/tmp}/tcqj-exam-venv.XXXXXX")
+python3 -m venv "$venv_dir"
+source "$venv_dir/bin/activate"
 python -m pip install --index-url https://download.pytorch.org/whl/cu124 \
   --extra-index-url https://pypi.org/simple torch==2.6.0+cu124 torchvision==0.21.0+cu124
 python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.1.0 \
@@ -47,6 +61,12 @@ python scripts/run_reconstruction.py --config configs/scenes/scene_c.yaml \
 ~~~
 
 环境的原始故障和干净环境复验见 [ENVIRONMENT.md](ENVIRONMENT.md)。参数对照、逐对指标和原始产物入口见 [EXPERIMENTS.md](EXPERIMENTS.md)。
+
+## 干净检出复验
+
+11 月 29 日在 CloudStudio T4 上另行检出 `abfa435` 并创建全新虚拟环境。依照上面的版本安装依赖，`pip check` 通过。复用已下载的原版权重，复制后再次校验 SHA-256。A 预检通过，A、B、C 各自的再次重建均成功，三份 PLY 分别与上表的提交产物逐字节一致。复测汇总、哈希和原始运行清单见 [干净检出复验记录](docs/validation/clean_checkout/comparison.txt)。
+
+题目入口的 `M2_complete` 与 `geometry_quality_accepted` 标记沿用题目的默认值。T4 运行可查对应 run 的 `backend_fingerprint.json`，其中记录实际模型设备 `cuda:0`。几何精度的验证边界见下文。
 
 ## 改动与证据范围
 

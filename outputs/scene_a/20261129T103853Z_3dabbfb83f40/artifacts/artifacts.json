@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "kind": "artifact_index",
+  "artifacts": {
+    "scene.ply": {
+      "path": "artifacts/scene.ply",
+      "sha256": "f36d8439e177095ea35bd183dce6e12b604bcfaaa2a6f98461567b23341b716c",
+      "bytes": 398032
+    },
+    "cameras.json": {
+      "path": "artifacts/cameras.json",
+      "sha256": "c003bf8cbbd4e1d606f27ebbf54fbd34713641344feba41549dade06f524b951",
+      "bytes": 3851
+    },
+    "point_sources.npz": {
+      "path": "artifacts/point_sources.npz",
+      "sha256": "bd073fb8c56a6ef4e9788dd67c9a17864003e34827e30ad22dd191ad1b04abbf",
+      "bytes": 62019
+    }
+  },
+  "index_file": "artifacts/artifacts.json",
+  "point_count": 14734,
+  "camera_count": 2,
+  "ply_coordinate_dtype": "float64",
+  "rgb_encoding": "uint8; round-to-nearest-even from normalized RGB; maximum error 0.5/255",
+  "result": {
+    "schema_version": 1,
+    "result_kind": "reconstruction_result",
+    "image_ids": [
+      "01.png",
+      "02.png"
+    ],
+    "point_count": 14734,
+    "camera_count": 2,
+    "reference_image_id": "01.png",
+    "scale_status": "unverified",
+    "coordinate_convention": {
+      "handedness": "right",
+      "camera_axes": {
+        "x": "right",
+        "y": "down",
+        "z": "forward"
+      },
+      "vectors": "column",
+      "pose": "camera_to_standard_world",
+      "world_reference": "first_registered_camera_in_manifest_order",
+      "intrinsics_pixels": "processed_image",
+      "dimensions": "H,W",
+      "pixels": "x,y"
+    },
+    "T_standard_world_from_upstream_world": [
+      [
+        0.9956508303646643,
+        -0.06956668988657033,
+        -0.061965014544524875,
+        -0.017725789789262
+      ],
+      [
+        0.0017164741712000816,
+        0.6787160741411139,
+        -0.7343986452168049,
+        0.13917434566300782
+      ],
+      [
+        0.09314634162942279,
+        0.731098355907045,
+        0.6758837029789873,
+        1.6153078172392776
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "processed_hw": [
+      [
+        384,
+        512
+      ],
+      [
+        384,
+        512
+      ]
+    ],
+    "source_observation_index_meaning": "zero-based row in each original sparse view; not a pixel coordinate",
+    "availability": {
+      "source_pixels_xy": {
+        "status": "available"
+      },
+      "point_confidence": {
+        "status": "unavailable",
+        "reason": "No validated per-observation reconstruction confidence was supplied"
+      }
+    },
+    "filtering": {
+      "input_count": 14734,
+      "retained_count": 14734,
+      "removed_nonfinite": 0,
+      "removed_confidence": 0,
+      "retained_fraction": 1.0,
+      "per_view": [
+        {
+          "image_id": "01.png",
+          "input_count": 7367,
+          "retained_count": 7367
+        },
+        {
+          "image_id": "02.png",
+          "input_count": 7367,
+          "retained_count": 7367
+        }
+      ],
+      "confidence_field": null,
+      "confidence_threshold": null,
+      "confidence_strategy": "disabled",
+      "threshold_comparison": ">=",
+      "same_mask_for_all_observation_fields": true
+    },
+    "geometry_quality_accepted": false
+  },
+  "readback_checks": {
+    "point_count_and_coordinates": true,
+    "rgb_row_correspondence": true,
+    "coordinate_range": true,
+    "camera_ids_matrices_and_conventions": true,
+    "source_rows_masks_and_optional_fields": true
+  },
+  "publication": "atomic rename of verified new artifact directory",
+  "geometry_quality_accepted": false
+}
